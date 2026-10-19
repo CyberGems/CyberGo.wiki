@@ -8,7 +8,11 @@ CyberGo shows due items in a dedicated reminder window, separate from the main a
 
 The window is compact by design and lists every reminder that is currently due, ordered with the most urgent first. Overdue items lead the list, and items without a resolvable date sink to the bottom.
 
-Each row shows the item title, its due phrase, and an icon that distinguishes events from tasks. The due phrase is written in friendly terms, such as *in 5 min* or *overdue by 2 h*, and it refreshes on its own while the window stays open so it never goes stale.
+Each row carries everything in **one line**: an icon that distinguishes events from tasks, the title, and how far away the moment is. The title is shortened with an ellipsis when the window is narrow, never wrapped.
+
+The moment is written in a short form, such as *in 5 min*, *in 3 d* or *2 h ago*. The color of the row says whether the moment has passed. It refreshes on its own while the window stays open, so it never goes stale.
+
+The text of the window is not selected when the pointer drags over it, the way a panel of the application behaves.
 
 ---
 
@@ -22,11 +26,12 @@ Each row shows the item title, its due phrase, and an icon that distinguishes ev
 | **Mark as done** | Completes the item, for tasks only |
 | **Dismiss** | Clears the reminder, advancing a repeating item to its next occurrence |
 
-**From the inspector**, below the list, the selected item is detailed with its kind, title, and due phrase, together with the full set of actions:
+**From the bar below the list**, the selection is described in one line, with the name of the item and the moment. The actions below it work on **the whole selection**, so five reminders can be dismissed at once:
 
-- **Open** opens the item in the main window
-- **Dismiss** clears the reminder
+- **Open** opens the item in the main window, when a single one is selected
 - **Snooze** offers 10 minutes, 1 hour, tomorrow at 9, or a custom amount you set with a unit of minutes, hours, or days
+- **Mark as done** appears when every selected item is a task
+- **Dismiss** clears the reminders
 
 The header of the window carries three more controls:
 
@@ -38,7 +43,11 @@ The header of the window carries three more controls:
 
 ## Selecting items
 
-**A single click** selects one item. **Ctrl+click** adds or removes an item from the selection, and the inspector then reports how many items are selected.
+**A single click** selects one item. **Ctrl+click** adds or removes an item from the selection, and the bar below the list then reports how many items are selected.
+
+**Dragging** a rectangle over the list selects every row it touches, the way a file explorer does. Hold Ctrl while dragging to add those rows to the selection you already have.
+
+The **select all** button in the header selects every reminder, and turns into a clear button when everything is already selected.
 
 **Double-clicking** a row opens that item directly in the main window.
 
