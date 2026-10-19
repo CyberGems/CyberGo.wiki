@@ -42,9 +42,12 @@ The command palette can create an event or a task, open the reminder window, ope
 
 | Shortcut | Action |
 |---|---|
-| `Enter` or `Space` | Select the focused day or item |
+| `←` `→` `↑` `↓` | Move the focus between the days |
+| `Enter` or `Space` | Create an item on the focused day |
 | Double-click a day | Create an item on that day |
 | Double-click an item | Open it |
+
+The calendar keeps a single stop in the tab order, so the arrow keys are the way to move through the days.
 
 ---
 

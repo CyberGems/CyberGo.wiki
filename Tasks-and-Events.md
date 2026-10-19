@@ -62,7 +62,7 @@ A repeating item is created from the recurrence options in the editor. Four freq
 
 The **interval** field sets how many periods pass between repetitions, so *every 30 days* uses a daily frequency with an interval of 30.
 
-**Monthly day anchors** let a monthly repetition keep a fixed day of the month, such as the 15th. When the anchor day does not exist in a short month, CyberGo clamps it to the last day of that month and then returns to the original anchor afterward. For example, a task anchored on the 31st runs on the 28th, 29th, or 30th in shorter months, then goes back to the 31st.
+**Day anchors** let a monthly or yearly repetition keep a fixed day, such as the 15th. When the anchor day does not exist in a short month, CyberGo clamps it to the last day of that month and then returns to the original anchor afterward. For example, a task anchored on the 31st runs on the 28th, 29th, or 30th in shorter months, then goes back to the 31st. A yearly repetition keeps its day and its month, so a birthday on the 29th of February is still there four years later.
 
 An **until** date, if set, stops the repetition after that day. The last occurrence on or before the until date is still produced.
 
@@ -71,5 +71,7 @@ An **until** date, if set, stops the repetition after that day. The last occurre
 ## Completing and restoring
 
 Marking a task as done records the completion time, which is what the streak counter in the status bar is built from. Completing an item also stops any pending reminder for it.
+
+The state column says how far away an item is. A task that is late is marked as overdue, because it still waits to be done. An event that already happened has no state at all, because it is not late, it simply passed.
 
 Items you no longer need can be moved to the trash with the delete button in the toolbar, and the trash can be emptied or restored per item from the sidebar.
