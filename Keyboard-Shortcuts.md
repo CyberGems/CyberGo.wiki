@@ -21,6 +21,8 @@ The command palette can create an event or a task, open the reminder window, ope
 | Shortcut | Action |
 |---|---|
 | `↑` / `↓` | Move the selection |
+| `Shift` + `↑` / `↓` | Extend the selection |
+| `Space` | Mark or unmark the focused reminder |
 | `Enter` | Open the selected reminder |
 | `Delete` / `Backspace` | Dismiss the selected reminder |
 | `Ctrl+A` | Select every reminder, or clear the selection |
