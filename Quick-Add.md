@@ -33,6 +33,8 @@ Dates written with slashes, such as `12/03`, are not recognized yet and stay in 
 
 **Monthly day anchors** are also recognized: `el 15 de cada mes` and `on the 15th of every month` keep the 15th as the anchor day, so the repetition lands on that day each month.
 
+A plain `cada mes` keeps the day you typed it on, so a series created on the 31st comes back to the 31st after a shorter month. A yearly series does the same with its day and its month, so a birthday on the 29th of February is still there four years later.
+
 An **until** date can be appended, such as `every Monday until 2026-12-31`, which stops the repetition after that date.
 
 ---
