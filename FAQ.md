@@ -22,7 +22,7 @@ Daily, weekly, monthly, and yearly. The interval field sets how many periods pas
 
 ## What happens if the local database file is damaged?
 
-The app still starts. CyberGo restores the newest usable backup, and a notice at the top of the workspace tells you what the recovery had to do. If no backup can be used, the damaged file is set aside and a fresh agenda is started, so the original bytes are never thrown away without a trace.
+The app still starts. CyberGo restores the newest usable backup, and a notice at the top of the workspace tells you what the recovery had to do. The damaged file is always kept aside, next to the database, so the bytes it held are never thrown away. If no backup can be used, a fresh agenda is started instead.
 
 The local database also records its own version, so a future update can add fields to it without breaking an existing installation.
 
