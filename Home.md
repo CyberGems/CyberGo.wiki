@@ -4,7 +4,7 @@
 
 <h1 align="center">Welcome to the CyberGo Wiki!</h1>
 
-**CyberGo** is a privacy-focused agenda for Windows that keeps tasks, events, and reminders in one focused place. It stores all data 100% locally using SQL.js (SQLite compiled to WebAssembly), with no cloud, no accounts, and no tracking. Features include natural-language quick add, daily and monthly recurrence, a dedicated reminder window, and a password or PIN lock screen.
+**CyberGo** is a privacy-focused agenda for Windows that keeps tasks, events, and reminders in one focused place. It stores all data 100% locally using SQL.js (SQLite compiled to WebAssembly), with no cloud, no accounts, and no tracking. Features include natural-language quick add, daily, weekly, monthly and yearly recurrence, a dedicated reminder window, and a password or PIN lock screen.
 
 Here you can learn about the functions and detailed usage of CyberGo.
 
@@ -18,7 +18,7 @@ Here you can learn about the functions and detailed usage of CyberGo.
 |---|---|
 | **Tasks and Events** | Two item kinds with importance, groups, colors, notes, and all-day support |
 | **Quick Add** | Natural-language parsing in English and Spanish, such as `Pagar el agua cada 30 días` |
-| **Recurrence** | Daily intervals and monthly day anchors, with local date and time parsing |
+| **Recurrence** | Daily, weekly, monthly and yearly intervals, with monthly and yearly day anchors, and local date and time parsing |
 | **List and Calendar** | Two complementary views over the same data, with persisted column widths |
 | **Reminder Window** | Urgency states, multi-selection, quick actions, and full keyboard navigation |
 | **Security** | Password or PIN lock screen, recovery code, and an access log |

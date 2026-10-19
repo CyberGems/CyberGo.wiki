@@ -13,7 +13,7 @@ Quick Add is the field at the top of the main window. Type a phrase in plain lan
 | **A clock time** | `3pm tomorrow` | Tomorrow at 15:00 |
 | **A weekday** | `Team retro next Tuesday at 10` | The coming Tuesday at 10:00 |
 | **A time of day** | `Standup tonight` | Today at 21:00 |
-| **A date only** | `Flight on 12/03` | That date, with no clock time |
+| **All day** | `Vacaciones todo el día` | An all-day item, with no clock time |
 | **A bare title** | `Buy milk` | A task with no due date |
 
 ---
@@ -28,6 +28,8 @@ Recurring phrases are recognized in both languages.
 | `cada 2 semanas` / `every 2 weeks` | Weekly, interval of 2 |
 | `cada mes` / `every month` | Monthly, interval of 1 |
 | `cada año` / `every year` | Yearly, interval of 1 |
+
+Dates written with slashes, such as `12/03`, are not recognized yet and stay in the title.
 
 **Monthly day anchors** are also recognized: `el 15 de cada mes` and `on the 15th of every month` keep the 15th as the anchor day, so the repetition lands on that day each month.
 

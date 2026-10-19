@@ -32,7 +32,7 @@ Changes save as soon as you confirm them, and the drawer shows a short saved-sta
 | Option | Description |
 |---|---|
 | **Monitor** | Chooses which display the reminder window appears on, or the active monitor |
-| **Position** | Selects one of nine screen positions within that display |
+| **Position** | Selects one of six screen positions within that display |
 | **Preview** | Shows the reminder window with sample data so you can check the placement |
 | **Always on top** | Keeps the reminder window above other applications |
 
@@ -55,7 +55,7 @@ A **recovery code** is generated when you set a secret. It lets you back in if y
 
 ### Access log
 
-The access log records successful unlocks and failed attempts. You can turn it off, clear the existing entries, and set how long entries are kept.
+The access log records successful unlocks and failed attempts. You can turn it off and clear the existing entries. The log keeps the 100 most recent entries.
 
 ---
 
@@ -76,7 +76,6 @@ The access log records successful unlocks and failed attempts. You can turn it o
 |---|---|
 | **Export CSV** | Exports your items to a CSV file |
 | **Import CSV** | Imports items from a CSV file |
-| **Export ICS** | Exports your events to a calendar file |
 | **Import ICS** | Imports events from a calendar file |
 
 Imports validate the file first and report what was imported and what could not be read, so a malformed file never silently corrupts your agenda.

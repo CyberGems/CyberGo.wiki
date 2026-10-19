@@ -26,7 +26,7 @@ The command palette can create an event or a task, open the reminder window, ope
 | `Ctrl+A` | Select every reminder |
 | `Ctrl+click` | Add or remove an item from the selection |
 | `Double-click` | Open the item in the main window |
-| `Escape` | Close the reminder window |
+| `Escape` | Close the context menu |
 
 ---
 
@@ -35,7 +35,6 @@ The command palette can create an event or a task, open the reminder window, ope
 | Shortcut | Action |
 |---|---|
 | `Enter` | Create the item |
-| `Shift+Enter` | Insert a line break without creating the item |
 
 ---
 

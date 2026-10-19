@@ -20,6 +20,12 @@ Yes, the entire interface is available in English and Spanish, including the rem
 
 Daily, weekly, monthly, and yearly. The interval field sets how many periods pass between repetitions. Monthly repetitions can keep a fixed day of the month, and an optional until date stops the repetition.
 
+## What happens if the local database file is damaged?
+
+The app still starts. CyberGo restores the newest usable backup, and a notice at the top of the workspace tells you what the recovery had to do. If no backup can be used, the damaged file is set aside and a fresh agenda is started, so the original bytes are never thrown away without a trace.
+
+The local database also records its own version, so a future update can add fields to it without breaking an existing installation.
+
 ## What happens if I dismiss a repeating item?
 
 It advances to its next occurrence rather than being completed. Only a repeating item that has no further occurrence is removed from the pending list.
@@ -34,7 +40,7 @@ Go to **Settings**, then **Notifications**, and either pick a specific monitor o
 
 ## Can I import my existing calendar?
 
-Yes. **Settings**, then **Data**, imports and exports both CSV and ICS. Imports validate the file and report what was read, so a malformed file does not silently corrupt your agenda.
+Yes. **Settings**, then **Data**, exports your agenda to CSV and imports both CSV and ICS. Imports validate the file and report what was read, so a malformed file does not silently corrupt your agenda.
 
 ## How do I back up my data?
 

@@ -38,7 +38,7 @@ The header of the window carries three more controls:
 
 ## Selecting items
 
-**A single click** selects one item. **Ctrl+click** adds or removes an item from the selection, and the inspector then reports how many items are selected. Clicking an empty area clears the selection.
+**A single click** selects one item. **Ctrl+click** adds or removes an item from the selection, and the inspector then reports how many items are selected.
 
 **Double-clicking** a row opens that item directly in the main window.
 
@@ -62,7 +62,7 @@ Shortcuts are ignored while you are typing in a text field.
 
 ## Placement and behavior
 
-The reminder window can be placed on any monitor and in any of nine screen positions, configured in **Settings**. It can follow the active monitor, meaning it appears on whichever display you are currently working on. The main window remembers its own size and position, and restores them on the last available monitor when it reopens.
+The reminder window can be placed on any monitor and in any of six screen positions, configured in **Settings**. It can follow the active monitor, meaning it appears on whichever display you are currently working on. The main window remembers its own size and position, and restores them on the last available monitor when it reopens.
 
 **Always on top** is independent of the placement settings and can be toggled directly from the reminder window header.
 

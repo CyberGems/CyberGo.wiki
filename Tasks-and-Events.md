@@ -70,6 +70,6 @@ An **until** date, if set, stops the repetition after that day. The last occurre
 
 ## Completing and restoring
 
-Marking a task as done records the completion time, which is what the streak and weekly counters in the sidebar are built from. Completing an item also stops any pending reminder for it.
+Marking a task as done records the completion time, which is what the streak counter in the status bar is built from. Completing an item also stops any pending reminder for it.
 
-Items you no longer need can be moved to the trash from the item editor, and the trash can be emptied or restored per item from the sidebar.
+Items you no longer need can be moved to the trash with the delete button in the toolbar, and the trash can be emptied or restored per item from the sidebar.
