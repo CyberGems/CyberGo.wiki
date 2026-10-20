@@ -6,6 +6,8 @@ CyberGo shows due items in a dedicated reminder window, separate from the main a
 
 ## The reminder window
 
+While the app is locked, the window shows the lock instead of the list, so the content of the reminders is not on the screen. The sound still comes through, and the user can unlock the app right there. The **Visible** lock level shows the reminders and their content even when the app is locked.
+
 The window is compact by design and lists every reminder that is currently due, ordered with the most urgent first. Overdue items lead the list, and items without a resolvable date sink to the bottom.
 
 The reminders are **grouped by day**: overdue, today, tomorrow, this week and later. Each group carries the number of reminders it holds.

@@ -44,7 +44,7 @@ Changes save as soon as you confirm them, and the drawer shows a short saved-sta
 
 | Option | Description |
 |---|---|
-| **Lock level** | **Soft** blocks the main window but still lets reminders appear. **Hard** locks everything until you unlock it |
+| **Lock level** | **Visible** shows the reminders and their content while the app is locked. **Soft** lets the reminder through, with its sound, but not its content: the reminder window shows the lock, so the user can unlock it there. **Hard** locks everything until you unlock it |
 | **Lock on launch** | Asks for the password or PIN when CyberGo starts |
 
 ### Password or PIN
