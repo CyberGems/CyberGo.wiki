@@ -8,9 +8,13 @@ CyberGo shows due items in a dedicated reminder window, separate from the main a
 
 The window is compact by design and lists every reminder that is currently due, ordered with the most urgent first. Overdue items lead the list, and items without a resolvable date sink to the bottom.
 
+The reminders are **grouped by day**: overdue, today, tomorrow, this week and later. Each group carries the number of reminders it holds.
+
 Each row carries everything in **one line**: an icon that distinguishes events from tasks, the title, and how far away the moment is. The title is shortened with an ellipsis when the window is narrow, never wrapped.
 
-The moment is written in a short form, such as *in 5 min*, *in 3 d* or *2 h ago*. The color of the row says whether the moment has passed. It refreshes on its own while the window stays open, so it never goes stale.
+The moment is written in a short form, such as *in 5 min*, *in 3 d* or *2 h ago*. The color of the row says whether the moment has passed, and how late it is: the longer a reminder waits, the stronger the red. It refreshes on its own while the window stays open, so it never goes stale.
+
+Under the header there is a **quick filter**: all of them, the overdue ones, the tasks, or the events.
 
 The text of the window is not selected when the pointer drags over it, the way a panel of the application behaves.
 
@@ -33,11 +37,16 @@ The text of the window is not selected when the pointer drags over it, the way a
 - **Mark as done** appears when every selected item is a task
 - **Dismiss** clears the reminders
 
-The header of the window carries three more controls:
+The header of the window carries a few more controls:
 
+- **Select all** selects every reminder, and turns into a clear button when everything is already selected
 - **Stop sound** silences the alert without dismissing anything
-- **Dismiss all** clears every pending reminder at once
+- **More actions** holds the actions that work on every reminder
 - **Always on top** pins the window above other applications, and is shown as active when enabled
+
+Next to the total, the header says how many reminders are overdue.
+
+**The room the list leaves free** is not empty: it says how many reminders there are, which one is the oldest, and it holds the two actions that work on the whole list, **Snooze all** and **Dismiss all**. Dismissing every reminder asks before it does it, because it cannot be undone.
 
 ---
 

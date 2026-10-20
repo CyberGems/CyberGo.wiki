@@ -27,6 +27,7 @@ The command palette can create an event or a task, open the reminder window, ope
 | `Delete` / `Backspace` | Dismiss the selected reminder |
 | `Ctrl+A` | Select every reminder, or clear the selection |
 | `Ctrl+click` | Add or remove an item from the selection |
+| Dragging a rectangle | Select every reminder it touches |
 | `Double-click` | Open the item in the main window |
 | `Escape` | Close the context menu |
 
