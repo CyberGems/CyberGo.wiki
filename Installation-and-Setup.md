@@ -65,7 +65,7 @@ npm run dev
 | `npm run build` | Build the production renderer and Electron bundles |
 | `npm run build:electron` | Run electron-builder with the default output directory |
 | `npm run release:pre` | Run validation and build a versioned Windows NSIS installer |
-| `npm run assets` | Regenerate the provisional app assets |
+| `npm run assets` | Regenerate the tray icon and the notification sound |
 
 `npm run release:pre` places the artifacts in a unique temporary directory and prints the exact path when it finishes.
 
