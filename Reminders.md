@@ -69,10 +69,11 @@ The reminder window is fully operable without the mouse.
 | Key | Action |
 |---|---|
 | `↑` / `↓` | Move the selection |
+| `Shift` + `↑` / `↓` | Extend the selection |
+| `Space` | Mark or unmark the focused reminder |
 | `Enter` | Open the selected reminder |
 | `Delete` / `Backspace` | Dismiss the selected reminder |
-| `Ctrl+A` | Select every reminder |
-| `Escape` | Close the window |
+| `Ctrl+A` | Select every reminder, or clear the selection |
 
 Shortcuts are ignored while you are typing in a text field.
 
@@ -83,6 +84,8 @@ Shortcuts are ignored while you are typing in a text field.
 The reminder window can be placed on any monitor and in any of six screen positions, configured in **Settings**. It can follow the active monitor, meaning it appears on whichever display you are currently working on. The main window remembers its own size and position, and restores them on the last available monitor when it reopens.
 
 **Always on top** is independent of the placement settings and can be toggled directly from the reminder window header.
+
+The window remembers the size you give it, and opens it the same way every time. The position does not belong to it: it follows the monitor and the corner that are chosen in the settings.
 
 ---
 
