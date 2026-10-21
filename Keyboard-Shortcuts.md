@@ -5,10 +5,15 @@
 | Shortcut | Action |
 |---|---|
 | `Ctrl+K` | Open or close the command palette |
+| `Ctrl` + `click` | Add or remove an item from the selection |
 | `Alt+Shift+G` | Quick capture from anywhere in Windows |
 | `Enter` | Open the selected item, or confirm the focused action |
 | `Escape` | Close the current modal, or cancel the current action |
-| `Space` | Select the focused row in the item table |
+| `Space` | Mark or unmark the focused row in the item table |
+| `Shift` + `↑` / `↓` | Extend the selection to the focused row |
+| `Ctrl` + `A` | Select every row of the list, or clear the selection |
+| `Delete` | Delete the selected rows |
+| Dragging a rectangle | Select every row it touches |
 | `↑` / `↓` on a column handle | Resize the focused table column |
 | Double-click on a column handle | Restore that column's default width |
 

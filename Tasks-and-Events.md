@@ -68,6 +68,16 @@ An **until** date, if set, stops the repetition after that day. The last occurre
 
 ---
 
+## The list
+
+The main window shows the items in a table, one row each, with the date, the time, the state and the name. The name takes the room that is left, so it is never cut, and the state is written in a short form that tells how late the item is.
+
+The table can hold several items at once. A click picks one, Ctrl+click adds or removes, Shift+click takes a range, and dragging a rectangle over the rows picks everything it touches. The keyboard does the same: the arrows move, the space bar marks, Ctrl+A takes everything, and Delete removes what is marked. The buttons of the toolbar work on the whole selection.
+
+The sidebar filters the agenda by when an item is due, by its kind, and by its state, and the groups keep the items of a project together.
+
+The notes of an item are read when the pointer rests on its name.
+
 ## Completing and restoring
 
 Marking a task as done records the completion time, which is what the streak counter in the status bar is built from. Completing an item also stops any pending reminder for it.
