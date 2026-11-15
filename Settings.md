@@ -1,3 +1,5 @@
+**English** · [Español](Settings-es)
+
 # Settings
 
 Settings opens as a drawer with an icon navigation on the left and the section content on the right. There are four sections: **General**, **Notifications**, **Security**, and **Data**.

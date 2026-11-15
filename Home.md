@@ -1,3 +1,5 @@
+**English** · [Español](Home-es)
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/CyberGems/CyberGo/main/public/icon.png" width="120" alt="CyberGo logo" />
 </p>

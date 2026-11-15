@@ -1,3 +1,5 @@
+**English** · [Español](Installation-and-Setup-es)
+
 # Installation & Setup
 
 ## Requirements

@@ -1,3 +1,5 @@
+**English** · [Español](How-Do-You-Use-es)
+
 # How Do You Use CyberGo?
 
 Simple everyday examples for people who just installed CyberGo.

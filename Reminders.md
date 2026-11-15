@@ -1,3 +1,5 @@
+**English** · [Español](Reminders-es)
+
 # Reminders
 
 CyberGo shows due items in a dedicated reminder window, separate from the main agenda.

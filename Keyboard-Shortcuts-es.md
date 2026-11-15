@@ -1,0 +1,73 @@
+[English](Keyboard-Shortcuts) · **Español**
+
+# Atajos de teclado
+
+## Ventana principal
+
+| Atajo | Acción |
+|---|---|
+| `Ctrl+K` | Abrir o cerrar la paleta de comandos |
+| `Ctrl` + `clic` | Añadir o quitar un elemento de la selección |
+| `Alt+Shift+G` | Captura rápida desde cualquier parte de Windows |
+| `Entrar` | Abrir el elemento seleccionado, o confirmar la acción enfocada |
+| `Escape` | Cerrar el modal actual, o cancelar la acción actual |
+| `Espacio` | Marcar o desmarcar la fila enfocada en la tabla de elementos |
+| `Mayús` + `↑` / `↓` | Extender la selección a la fila enfocada |
+| `Ctrl` + `A` | Seleccionar todas las filas de la lista, o borrar la selección |
+| `Supr` | Eliminar las filas seleccionadas |
+| Arrastrar un rectángulo | Seleccionar cada fila que toque |
+| `↑` / `↓` en un asa de columna | Redimensionar la columna enfocada de la tabla |
+| Doble clic en un asa de columna | Restaurar el ancho predeterminado de esa columna |
+
+La paleta de comandos puede crear un evento o una tarea, abrir la ventana de recordatorios, abrir la configuración, bloquear la aplicación, saltar a un filtro y abrir cualquier elemento existente.
+
+---
+
+## Ventana de recordatorios
+
+| Atajo | Acción |
+|---|---|
+| `↑` / `↓` | Mover la selección |
+| `Mayús` + `↑` / `↓` | Extender la selección |
+| `Espacio` | Marcar o desmarcar el recordatorio enfocado |
+| `Entrar` | Abrir el recordatorio seleccionado |
+| `Supr` / `Retroceso` | Descartar el recordatorio seleccionado |
+| `Ctrl+A` | Seleccionar todos los recordatorios, o borrar la selección |
+| `Ctrl+clic` | Añadir o quitar un elemento de la selección |
+| Arrastrar un rectángulo | Seleccionar cada recordatorio que toque |
+| `Doble clic` | Abrir el elemento en la ventana principal |
+| `Escape` | Cerrar el menú contextual |
+
+---
+
+## Agregado rápido
+
+| Atajo | Acción |
+|---|---|
+| `Entrar` | Crear el elemento |
+
+---
+
+## Vista de calendario
+
+| Atajo | Acción |
+|---|---|
+| `←` `→` `↑` `↓` | Mover el foco entre los días |
+| `Entrar` o `Espacio` | Crear un elemento en el día enfocado |
+| Doble clic en un día | Crear un elemento en ese día |
+| Doble clic en un elemento | Abrirlo |
+
+El calendario mantiene una sola parada en el orden de tabulación, así que las teclas de flecha son la forma de moverse entre los días.
+
+---
+
+## Modales
+
+Todos los modales siguen las mismas dos reglas:
+
+| Atajo | Acción |
+|---|---|
+| `Entrar` | Confirmar la acción enfocada |
+| `Escape` | Cerrar el modal sin guardar |
+
+La pista de cada uno se muestra en la interfaz, y `Escape` siempre está disponible.

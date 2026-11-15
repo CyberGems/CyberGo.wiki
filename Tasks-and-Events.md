@@ -1,3 +1,5 @@
+**English** · [Español](Tasks-and-Events-es)
+
 # Tasks and Events
 
 CyberGo has two kinds of item. Both share most of their fields.

@@ -1,3 +1,5 @@
+**English** · [Español](FAQ-es)
+
 # FAQ
 
 ## Is CyberGo really free?

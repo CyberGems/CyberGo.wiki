@@ -1,3 +1,5 @@
+**English** · [Español](Quick-Add-es)
+
 # Quick Add
 
 Quick Add is the field at the top of the main window. Type a phrase in plain language, press `Enter`, and CyberGo creates the item for you.
