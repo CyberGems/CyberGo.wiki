@@ -17,7 +17,7 @@
 3. Run the installer and follow the prompts
 4. Start CyberGo from the Start menu
 
-The installer is not digitally signed yet, so Windows SmartScreen may show a warning because the file has no code-signing reputation. You can inspect the source, compare the SHA-256 value published with the release, or build the installer yourself to confirm what you are running. The SHA-256 value ships next to the installer as a SHA256SUMS.txt file among the release assets, and  checks the download against it.
+The installer is not digitally signed yet, so Windows SmartScreen may show a warning because the file has no code-signing reputation. You can inspect the source, compare the SHA-256 value published with the release, or build the installer yourself to confirm what you are running. The SHA-256 value ships next to the installer as a SHA256SUMS.txt file among the release assets, and `sha256sum -c SHA256SUMS.txt` checks the download against it.
 
 ---
 
