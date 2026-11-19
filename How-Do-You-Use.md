@@ -58,9 +58,7 @@ Items carry an **importance** level, a **group**, a **color**, and **notes**. Gr
 
 ## Keep a backup
 
-Go to **Settings**, open the **Data** section, and use **Back up now**. CyberGo can also back up automatically on a schedule and keep the last few copies for you. Backups are plain files on your own disk, so you can copy them anywhere.
-
----
+**Settings → Data → Back up now** creates a copy immediately, and CyberGo can also back up automatically on a schedule. Backups are plain files on your own disk. See [Backup](Backup) for frequencies, retention and restore.
 
 ## Lock it when you step away
 

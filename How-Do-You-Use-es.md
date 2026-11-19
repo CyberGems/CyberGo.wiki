@@ -58,9 +58,7 @@ Los elementos llevan un nivel de **importancia**, un **grupo**, un **color** y *
 
 ## Mantén una copia de seguridad
 
-Ve a **Configuración**, abre la sección **Datos** y usa **Hacer copia ahora**. CyberGo también puede hacer copias automáticas según una programación y conservar las últimas copias por ti. Las copias son archivos normales en tu propio disco, así que puedes copiarlas donde quieras.
-
----
+**Configuración → Datos → Crear copia ahora** crea una copia al instante, y CyberGo también puede hacer copias automáticas según una programación. Las copias son archivos normales en tu propio disco. Consulta [Copias de seguridad](Backup-es) para frecuencias, retención y restauración.
 
 ## Blócalo cuando te alejas
 

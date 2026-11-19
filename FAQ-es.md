@@ -46,7 +46,7 @@ Sí. **Configuración**, luego **Datos**, exporta tu agenda a CSV e importa tant
 
 ## ¿Cómo hago una copia de seguridad de mis datos?
 
-**Configuración**, luego **Datos**, ofrece una copia automática según una programación, un botón manual **Hacer copia ahora** y una acción de restauración para cualquier copia que tengas. Las copias son archivos normales en tu propio disco.
+**Configuración**, luego **Datos**, ofrece una copia automática según una programación, un botón manual **Hacer copia ahora** y una acción de restauración para cualquier copia que tengas. Las copias son archivos normales en tu propio disco. Consulta [Copias de seguridad](Backup-es) para el comportamiento de cada opción.
 
 ## ¿Qué ocurre si olvido mi contraseña o PIN?
 

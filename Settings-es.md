@@ -65,12 +65,7 @@ El registro de accesos anota los desbloqueos con éxito y los intentos fallidos.
 
 ### Copias de seguridad
 
-| Opción | Descripción |
-|---|---|
-| **Copia automática** | Hace una copia según una programación |
-| **Conservar últimas** | Cuántas copias automáticas conservar, siendo siete lo predeterminado |
-| **Hacer copia ahora** | Crea una copia de inmediato |
-| **Restaurar** | Restaura los datos desde una copia que elijas |
+Las copias automáticas, la retención, **Crear copia ahora** y la restauración están documentadas en [Copias de seguridad](Backup-es).
 
 ### Importar y exportar
 

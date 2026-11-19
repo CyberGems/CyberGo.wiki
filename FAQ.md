@@ -46,7 +46,7 @@ Yes. **Settings**, then **Data**, exports your agenda to CSV and imports both CS
 
 ## How do I back up my data?
 
-**Settings**, then **Data**, offers an automatic backup on a schedule, a manual **Back up now** button, and a restore action for any backup you have. Backups are plain files on your own disk.
+**Settings**, then **Data**, offers an automatic backup on a schedule, a manual **Back up now** button, and a restore action for any backup you have. Backups are plain files on your own disk. See [Backup](Backup) for the full behavior of each option.
 
 ## What happens if I forget my password or PIN?
 

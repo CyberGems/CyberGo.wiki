@@ -65,12 +65,7 @@ The access log records successful unlocks and failed attempts. You can turn it o
 
 ### Backups
 
-| Option | Description |
-|---|---|
-| **Automatic backup** | Backs up on a schedule |
-| **Keep last** | How many automatic backups to keep, the default being seven |
-| **Back up now** | Creates a backup immediately |
-| **Restore** | Restores the data from a backup you select |
+Automatic backups, retention, **Back up now** and restore are documented in [Backup](Backup).
 
 ### Import and export
 
