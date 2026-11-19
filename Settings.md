@@ -2,7 +2,7 @@
 
 # Settings
 
-Settings opens as a drawer with an icon navigation on the left and the section content on the right. There are four sections: **General**, **Notifications**, **Security**, and **Data**.
+Settings opens as a drawer with an icon navigation on the left and the section content on the right. There are four sections: **General**, **Reminders**, **Security**, and **Backup & data**.
 
 Changes save as soon as you confirm them, and the drawer shows a short saved-state confirmation so you know the change went through.
 
@@ -24,17 +24,17 @@ Changes save as soon as you confirm them, and the drawer shows a short saved-sta
 
 | Option | Description |
 |---|---|
-| **Enable sound** | Turns the alert sound on or off |
-| **Choose sound** | Selects a custom audio file to use |
-| **Default sound** | Returns to the built-in chime |
+| **Sound** | Turns the alert sound on or off; the toggle reads **On** |
+| **Choose file** | Selects a custom audio file (mp3, wav or ogg) to use |
+| **Use the built-in sound** | Returns to the built-in chime |
 | **Test** | Plays the current sound so you can hear it before saving |
 
-### Display
+### Display and position
 
 | Option | Description |
 |---|---|
-| **Monitor** | Chooses which display the reminder window appears on, or the active monitor |
-| **Position** | Selects one of six screen positions within that display |
+| **Reminder monitor** | Chooses which display the reminder window appears on, or the active monitor |
+| **Position on monitor** | Selects one of six screen positions within that display |
 | **Preview** | Shows the reminder window with sample data so you can check the placement |
 | **Always on top** | Keeps the reminder window above other applications |
 
@@ -47,7 +47,7 @@ Changes save as soon as you confirm them, and the drawer shows a short saved-sta
 | Option | Description |
 |---|---|
 | **Lock level** | **Visible** shows the reminders and their content while the app is locked. **Soft** lets the reminder through, with its sound, but not its content: the reminder window shows the lock, so the user can unlock it there. **Hard** locks everything until you unlock it |
-| **Lock on launch** | Asks for the password or PIN when CyberGo starts |
+| **Ask for the password or PIN on launch** | Asks for the password or PIN when CyberGo starts |
 
 ### Password or PIN
 
@@ -74,6 +74,8 @@ Automatic backups, retention, **Back up now** and restore are documented in [Bac
 | **Export CSV** | Exports your items to a CSV file |
 | **Import CSV** | Imports items from a CSV file |
 | **Import ICS** | Imports events from a calendar file |
+
+**Back up now** creates a manual copy and **Open data folder** shows where the backups are stored.
 
 Imports validate the file first and report what was imported and what could not be read, so a malformed file never silently corrupts your agenda.
 

@@ -2,7 +2,7 @@
 
 # Configuración
 
-Configuración se abre como un cajón con una navegación por iconos a la izquierda y el contenido de la sección a la derecha. Hay cuatro secciones: **General**, **Notificaciones**, **Seguridad** y **Datos**.
+Configuración se abre como un cajón con una navegación por iconos a la izquierda y el contenido de la sección a la derecha. Hay cuatro secciones: **General**, **Avisos**, **Seguridad** y **Backup y datos**.
 
 Los cambios se guardan en cuanto los confirmas, y el cajón muestra una breve confirmación de estado guardado para que sepas que el cambio se aplicó.
 
@@ -24,19 +24,19 @@ Los cambios se guardan en cuanto los confirmas, y el cajón muestra una breve co
 
 | Opción | Descripción |
 |---|---|
-| **Activar sonido** | Enciende o apaga el sonido de la alerta |
-| **Elegir sonido** | Selecciona un archivo de audio personalizado que usar |
-| **Sonido predeterminado** | Vuelve a la campana integrada |
+| **Sonido** | Enciende o apaga el sonido de la alerta; el interruptor señala **Activado** |
+| **Elegir archivo** | Selecciona un archivo de audio personalizado (mp3, wav u ogg) que usar |
+| **Usar el sonido de serie** | Vuelve a la campana integrada |
 | **Probar** | Reproduce el sonido actual para que lo oigas antes de guardar |
 
-### Visualización
+### Pantalla y posición
 
 | Opción | Descripción |
 |---|---|
-| **Monitor** | Elige en qué pantalla aparece la ventana de recordatorios, o el monitor activo |
-| **Posición** | Selecciona una de seis posiciones de pantalla dentro de esa pantalla |
-| **Vista previa** | Muestra la ventana de recordatorios con datos de ejemplo para comprobar la colocación |
-| **Siempre visible** | Mantiene la ventana de recordatorios por encima de otras aplicaciones |
+| **Monitor de avisos** | Elige en qué pantalla aparece la ventana de avisos, o el monitor activo |
+| **Posición en el monitor** | Selecciona una de seis posiciones de pantalla dentro de esa pantalla |
+| **Previsualizar** | Muestra la ventana de avisos con datos de ejemplo para comprobar la colocación |
+| **Siempre encima** | Mantiene la ventana de avisos por encima de otras aplicaciones |
 
 ---
 
@@ -47,7 +47,7 @@ Los cambios se guardan en cuanto los confirmas, y el cajón muestra una breve co
 | Opción | Descripción |
 |---|---|
 | **Nivel de bloqueo** | **Visible** muestra los recordatorios y su contenido mientras la aplicación está bloqueada. **Suave** deja pasar el recordatorio, con su sonido, pero no su contenido: la ventana de recordatorios muestra el bloqueo, para que el usuario pueda desbloquear desde allí. **Duro** bloquea todo hasta que lo desbloquees |
-| **Bloquear al iniciar** | Pide la contraseña o el PIN cuando CyberGo arranca |
+| **Pedir clave al abrir** | Pide la contraseña o el PIN cuando CyberGo arranca |
 
 ### Contraseña o PIN
 
@@ -74,6 +74,8 @@ Las copias automáticas, la retención, **Crear copia ahora** y la restauración
 | **Exportar CSV** | Exporta tus elementos a un archivo CSV |
 | **Importar CSV** | Importa elementos desde un archivo CSV |
 | **Importar ICS** | Importa eventos desde un archivo de calendario |
+
+**Copiar ahora** crea una copia manual y **Abrir carpeta de datos** muestra dónde se guardan las copias.
 
 Las importaciones validan el archivo primero e informan de qué se importó y qué no se pudo leer, así un archivo con formato incorrecto nunca corrompe tu agenda en silencio.
 

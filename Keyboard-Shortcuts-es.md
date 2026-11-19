@@ -7,6 +7,7 @@
 | Atajo | Acción |
 |---|---|
 | `Ctrl+K` | Abrir o cerrar la paleta de comandos |
+| `F1` | Abrir el diálogo Acerca de |
 | `Ctrl` + `clic` | Añadir o quitar un elemento de la selección |
 | `Alt+Shift+G` | Captura rápida desde cualquier parte de Windows |
 | `Entrar` | Abrir el elemento seleccionado, o confirmar la acción enfocada |
