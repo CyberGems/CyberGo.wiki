@@ -8,10 +8,12 @@ CyberGo guarda tu agenda en una base de datos local, así que las copias son arc
 
 | Opción | Comportamiento |
 |---|---|
-| **Copia automática** | Hace copias según una programación |
-| **Conservar últimas** | Cuántas copias automáticas conservar; por defecto, siete |
+| **Copia automática** | Una vez al día, al arrancar cuando la última copia tiene más de 24 horas |
+| **Conservar últimas** | Cuántas copias automáticas conservar (1–60); por defecto, siete |
 | **Crear copia ahora** | Crea una copia inmediatamente |
 | **Restaurar** | Restaura los datos desde una copia que elijas |
+
+Las copias automáticas, manuales y previas a una restauración son archivos `.db` llamados `cybergo-auto-…`, `cybergo-manual-…` y `cybergo-pre-restore-…`, guardados en la carpeta `backups` junto a la base de datos.
 
 Si el archivo de la base de datos local se daña, la aplicación sigue arrancando: CyberGo restaura la copia más reciente que sea utilizable y un aviso en la parte superior del espacio de trabajo te cuenta qué pasó.
 

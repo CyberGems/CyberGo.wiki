@@ -8,10 +8,12 @@ CyberGo keeps your agenda in a local database, so backups are plain files on you
 
 | Option | Behavior |
 |---|---|
-| **Automatic backup** | Backs up on a schedule |
-| **Keep last** | How many automatic backups to keep; the default is seven |
+| **Automatic backup** | Once a day, at launch when the last copy is more than 24 hours old |
+| **Keep last** | How many automatic backups to keep (1–60); the default is seven |
 | **Back up now** | Creates a backup immediately |
 | **Restore** | Restores the data from a backup you select |
+
+Automatic, manual and pre-restore copies are `.db` files named `cybergo-auto-…`, `cybergo-manual-…` and `cybergo-pre-restore-…`, kept in the `backups` folder beside the database.
 
 If the local database file is damaged, the app still starts: CyberGo restores the newest usable backup and a notice at the top of the workspace tells you what happened.
 
