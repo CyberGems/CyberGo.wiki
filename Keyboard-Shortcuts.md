@@ -9,7 +9,7 @@
 | `Ctrl+K` | Open or close the command palette |
 | `F1` | Open the About dialog |
 | `Ctrl` + `click` | Add or remove an item from the selection |
-| `Alt+Shift+G` | Quick capture from anywhere in Windows |
+| `Alt+G` | Quick capture from anywhere in Windows |
 | `Enter` | Open the selected item, or confirm the focused action |
 | `Escape` | Close the current modal, or cancel the current action |
 | `Space` | Mark or unmark the focused row in the item table |

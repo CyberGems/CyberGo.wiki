@@ -9,7 +9,7 @@
 | `Ctrl+K` | Abrir o cerrar la paleta de comandos |
 | `F1` | Abrir el diálogo Acerca de |
 | `Ctrl` + `clic` | Añadir o quitar un elemento de la selección |
-| `Alt+Shift+G` | Captura rápida desde cualquier parte de Windows |
+| `Alt+G` | Captura rápida desde cualquier parte de Windows |
 | `Entrar` | Abrir el elemento seleccionado, o confirmar la acción enfocada |
 | `Escape` | Cerrar el modal actual, o cancelar la acción actual |
 | `Espacio` | Marcar o desmarcar la fila enfocada en la tabla de elementos |
