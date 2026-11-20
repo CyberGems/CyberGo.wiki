@@ -17,7 +17,11 @@
 3. Ejecuta el instalador y sigue los pasos
 4. Inicia CyberGo desde el menú Inicio
 
-El instalador aún no está firmado digitalmente, así que Windows SmartScreen puede mostrar un aviso porque el archivo no tiene reputación de firma de código. Puedes inspeccionar el código fuente, comparar el valor SHA-256 publicado con la versión, o compilar tú mismo el instalador para confirmar lo que ejecutas. El valor SHA-256 viaja junto al instalador como un archivo SHA256SUMS.txt entre los assets del release, y `sha256sum -c SHA256SUMS.txt` comprueba la descarga contra él.
+El instalador aún no está firmado digitalmente, así que Windows SmartScreen puede mostrar un aviso porque el archivo no tiene reputación de firma de código.
+
+- Puedes inspeccionar el código fuente, comparar el valor SHA-256 publicado con la versión, o compilar tú mismo el instalador para confirmar lo que ejecutas.
+- El valor SHA-256 viaja junto al instalador como un archivo `SHA256SUMS.txt` entre los assets del release.
+- Ejecuta `sha256sum -c SHA256SUMS.txt` para comprobar la descarga contra él.
 
 ---
 

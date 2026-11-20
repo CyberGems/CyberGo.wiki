@@ -64,7 +64,11 @@ Un elemento repetitivo se crea a partir de las opciones de recurrencia del edito
 
 El campo **intervalo** define cuántos periodos pasan entre repeticiones, así que *cada 30 días* usa una frecuencia diaria con un intervalo de 30.
 
-Los **anclajes de día** permiten que una repetición mensual o anual mantenga un día fijo, como el 15. Cuando el día ancla no existe en un mes corto, CyberGo lo ajusta al último día de ese mes y luego vuelve al ancla original. Por ejemplo, una tarea anclada el 31 se ejecuta el 28, 29 o 30 en los meses más cortos, y luego vuelve al 31. Una repetición anual mantiene su día y su mes, así que un cumpleaños del 29 de febrero sigue ahí cuatro años después.
+Los **anclajes de día** permiten que una repetición mensual o anual mantenga un día fijo, como el 15.
+
+- Cuando el día ancla no existe en un mes corto, CyberGo lo ajusta al último día de ese mes y luego vuelve al ancla original.
+- Por ejemplo, una tarea anclada el 31 se ejecuta el 28, 29 o 30 en los meses más cortos, y luego vuelve al 31.
+- Una repetición anual mantiene su día y su mes, así que un cumpleaños del 29 de febrero sigue ahí cuatro años después.
 
 Una fecha **hasta**, si se define, detiene la repetición tras ese día. La última ocurrencia en o antes de la fecha hasta se sigue produciendo.
 
