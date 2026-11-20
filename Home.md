@@ -27,6 +27,10 @@ Here you can learn about the functions and detailed usage of CyberGo.
 | **Data Portability** | CSV and ICS import and export, plus manual backups and restore |
 | **Customization** | Three themes, monitor-aware placement, and an always-on-top reminder window |
 
+### Privacy policy
+
+The full per-app statement, including the list of automatic connections and how to disable them, is in [PRIVACY.md](https://github.com/CyberGems/CyberGo/blob/main/PRIVACY.md). The suite-wide statement is at [cybergems.org/privacy](https://cybergems.org/privacy).
+
 ---
 
 ## Getting Started
@@ -72,3 +76,4 @@ If CyberGo is useful to you, help other people discover it:
   &nbsp;<a href="https://t.me/share/url?url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcybergo%2F&text=CyberGo%20%E2%80%94%20free%20%26%20open-source%20desktop%20agenda%20for%20Windows"><img src="https://img.shields.io/badge/Share_on_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Share on Telegram" /></a>
   &nbsp;<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcybergo%2F"><img src="https://img.shields.io/badge/Share_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Share on LinkedIn" /></a>
 </p>
+
