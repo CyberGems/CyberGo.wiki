@@ -50,6 +50,10 @@ Después, la ventana principal se abre con una agenda vacía y un campo de Agreg
 
 **Configuración**, luego **Notificaciones**, es donde eliges el sonido, el monitor para la ventana de recordatorios, su posición en la pantalla y si permanece siempre visible. Usa la vista previa para comprobar la colocación antes de que llegue un recordatorio real.
 
+### Avisos de actualización
+
+El interruptor de **Configuración → General** controla los avisos automáticos, y la misma opción aparece en **Acerca de**. Usa **Buscar actualizaciones** en Acerca de para descargar e instalar una versión manualmente, aunque los avisos estén apagados. CyberGo verifica el SHA-256 del instalador antes de iniciar la instalación. Deja marcada **Ejecutar CyberGo** en la pantalla Finalizar para abrir automáticamente la nueva versión.
+
 ---
 
 ## Compilar desde el código fuente

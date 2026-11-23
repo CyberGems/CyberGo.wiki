@@ -50,6 +50,10 @@ After that, the main window opens with an empty agenda and a Quick Add field rea
 
 **Settings**, then **Notifications**, is where you choose the sound, the monitor for the reminder window, its position on the screen, and whether it stays always on top. Use the preview to check the placement before a real reminder arrives.
 
+### Update notices
+
+The **Settings → General** toggle controls automatic update notices, and the same switch appears in **About**. Use **Check for updates** in About to download and install a release manually, even when notices are off. CyberGo checks the installer’s SHA-256 before setup starts. Leave **Run CyberGo** selected on the installer’s Finish screen to open the new version automatically.
+
 ---
 
 ## Building from source
