@@ -52,7 +52,11 @@ After that, the main window opens with an empty agenda and a Quick Add field rea
 
 ### Update notices
 
-The **Settings → General** toggle controls automatic update notices, and the same switch appears in **About**. Use **Check for updates** in About to download and install a release manually, even when notices are off. CyberGo checks the installer’s SHA-256 before setup starts. Leave **Run CyberGo** selected on the installer’s Finish screen to open the new version automatically.
+**Settings → General → Update notifications** controls automatic notices. **About** checks for updates on demand and shows the result, even when notices are off. Reopen a pending notice from the title bar.
+
+1. The floating notice previews the release notes. Choose **View on GitHub**, **Skip version**, **Later**, or **Update now**.
+2. After you choose **Update now**, the notice shows download progress. You can continue in the background or cancel the download.
+3. CyberGo verifies the installer’s SHA-256 checksum. When the update is ready, choose **Later** or **Restart to update**. Leave **Run CyberGo** selected on the installer’s Finish screen to open the new version.
 
 ---
 

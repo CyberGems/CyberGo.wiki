@@ -52,7 +52,11 @@ Después, la ventana principal se abre con una agenda vacía y un campo de Agreg
 
 ### Avisos de actualización
 
-El interruptor de **Configuración → General** controla los avisos automáticos, y la misma opción aparece en **Acerca de**. Usa **Buscar actualizaciones** en Acerca de para descargar e instalar una versión manualmente, aunque los avisos estén apagados. CyberGo verifica el SHA-256 del instalador antes de iniciar la instalación. Deja marcada **Ejecutar CyberGo** en la pantalla Finalizar para abrir automáticamente la nueva versión.
+**Configuración → General → Avisos de actualización** controla los avisos automáticos. **Acerca de** busca actualizaciones a petición y muestra el resultado, incluso con los avisos apagados. Puedes volver a abrir un aviso pendiente desde la barra de título.
+
+1. El aviso flotante muestra un adelanto de las notas de la versión. Elige **Ver en GitHub**, **Omitir versión**, **Más tarde** o **Actualizar ahora**.
+2. Al elegir **Actualizar ahora**, el aviso muestra el progreso. Puedes continuar en segundo plano o cancelar la descarga.
+3. CyberGo verifica la suma SHA-256 del instalador. Cuando la actualización esté lista, elige **Más tarde** o **Reiniciar para actualizar**. Deja marcada **Ejecutar CyberGo** en la pantalla Finalizar para abrir la nueva versión.
 
 ---
 
