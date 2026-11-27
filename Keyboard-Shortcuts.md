@@ -2,6 +2,8 @@
 
 # Keyboard Shortcuts
 
+**Shortcuts use one modifier.** Every key on this page takes a single modifier plus a key; the global quick capture (**Alt+G**) works from anywhere in Windows without borrowing a second one.
+
 ## Main window
 
 | Shortcut | Action |
