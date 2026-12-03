@@ -18,7 +18,7 @@ No. Tu agenda se almacena en una base de datos SQLite local gestionada por SQL.j
 
 Toda la interfaz está en inglés, español, alemán, francés, italiano y portugués (Brasil), incluida la ventana de recordatorios, el cajón de configuración, el menú de la bandeja y los menús contextuales de los campos editables. Eliges el idioma en **Configuración**.
 
-El alemán, el francés, el italiano y el portugués no tienen revisor nativo registrado, así que su redacción está sin revisar hasta que alguien la corrija. Agregado rápido entiende frases en inglés y en español; el analizador de lenguaje natural todavía no lee alemán, francés, italiano ni portugués.
+Agregado rápido lee frases en lenguaje natural en los seis idiomas, así que la fecha, la hora y la repetición funcionan con el idioma que elijas en **Configuración**.
 
 ## ¿Qué opciones de recurrencia se admiten?
 

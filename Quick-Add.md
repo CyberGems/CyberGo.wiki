@@ -43,9 +43,9 @@ An **until** date can be appended, such as `every Monday until 2026-12-31`, whic
 
 ## Language
 
-Quick Add works in English and Spanish. The interface itself ships in English, Spanish, German, French, Italian and Portuguese (Brazil), and the app follows whichever language you pick in **Settings**; the natural-language parser still reads only English and Spanish phrases. Spanish interval words such as *diaria*, *semanal*, *mensual*, and *anual* are recognized directly, and a Spanish day of the month keeps its monthly anchor.
+Quick Add reads English, Spanish, German, French, Italian and Portuguese, the same six languages the interface ships in, and the app follows whichever language you pick in **Settings**. Interval words such as *diaria*, *semanal*, *mensual*, *anual*, *täglich*, *hebdomadaire*, *mensile* and *mensal* are recognized directly, and a day of the month in any of the six keeps its monthly anchor.
 
-Weekday names are also understood in both languages. A phrase naming a weekday that has already passed this week rolls forward to the next occurrence, so `saturday evening` entered on a Saturday evening lands on the coming Monday at the stated hour.
+Weekday names are also understood in all six languages, with or without accents. A phrase naming a weekday that has already passed this week rolls forward to the next occurrence, so `saturday evening` entered on a Saturday evening lands on the coming Monday at the stated hour.
 
 ---
 

@@ -18,7 +18,7 @@ No. Your agenda is stored in a local SQLite database managed by SQL.js, in your 
 
 The entire interface ships in English, Spanish, German, French, Italian and Portuguese (Brazil), including the reminder window, the settings drawer, the tray menu and the context menus of editable fields. You choose the language in **Settings**.
 
-German, French, Italian and Portuguese have no native reviewer on record, so their wording is unverified until a speaker revises it. Quick Add understands phrases in English and Spanish; the natural-language parser does not read German, French, Italian or Portuguese yet.
+Quick Add reads natural-language phrases in all six languages, so the date, the time and the repeat work whichever language you pick in **Settings**.
 
 ## Which recurrence options are supported?
 

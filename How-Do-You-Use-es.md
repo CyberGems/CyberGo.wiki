@@ -18,7 +18,7 @@ La forma más rápida de añadir algo es **Agregado rápido**, el campo de la pa
 | `Ir al super el 15 de cada mes` | Una tarea que se repite el día 15 de cada mes |
 | `Team retro next Tuesday at 10` | Un evento el próximo martes a las 10:00 |
 
-La interfaz está en seis idiomas (inglés, español, alemán, francés, italiano y portugués), y Agregado rápido entiende inglés y español. Cuando una frase no contiene fecha, simplemente se convierte en una tarea sin fecha de vencimiento, así que siempre puedes escribir el título primero y refinarlo más tarde.
+La interfaz está en seis idiomas (inglés, español, alemán, francés, italiano y portugués), y Agregado rápido lee frases en los seis. Cuando una frase no contiene fecha, simplemente se convierte en una tarea sin fecha de vencimiento, así que siempre puedes escribir el título primero y refinarlo más tarde.
 
 ---
 

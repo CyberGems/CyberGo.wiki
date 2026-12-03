@@ -19,7 +19,7 @@ Here you can learn about the functions and detailed usage of CyberGo.
 | Feature | Description |
 |---|---|
 | **Tasks and Events** | Two item kinds with importance, groups, colors, notes, and all-day support |
-| **Quick Add** | Natural-language parsing in English and Spanish, such as `Pagar el agua cada 30 días` |
+| **Quick Add** | Natural-language parsing in all six languages, such as `Pagar el agua cada 30 días` |
 | **Interface** | English, Spanish, German, French, Italian and Portuguese (Brazil) |
 | **Recurrence** | Daily, weekly, monthly and yearly intervals, with monthly and yearly day anchors, and local date and time parsing |
 | **List and Calendar** | Two complementary views over the same data, with persisted column widths |
@@ -51,7 +51,7 @@ The full per-app statement, including the list of automatic connections and how 
 
 ### Core Features
 - [Tasks and Events](Tasks-and-Events): Item kinds, fields, and views
-- [Quick Add](Quick-Add): Natural-language entry in English and Spanish
+- [Quick Add](Quick-Add): Natural-language entry in all six languages
 - [Settings](Settings): Language, theme, reminders and security
 - [Reminders](Reminders): The reminder window, actions, and scheduling
 
