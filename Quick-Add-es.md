@@ -43,7 +43,7 @@ También se puede añadir una fecha **hasta**, como `every Monday until 2026-12-
 
 ## Idioma
 
-Agregado rápido funciona en inglés y español, y la aplicación sigue el idioma que elijas en **Configuración**. Las palabras de intervalo en español como *diaria*, *semanal*, *mensual* y *anual* se reconocen directamente, y un día del mes en español mantiene su ancla mensual.
+Agregado rápido funciona en inglés y español. La interfaz está en inglés, español, alemán, francés, italiano y portugués (Brasil), y la aplicación sigue el idioma que elijas en **Configuración**; el analizador de lenguaje natural todavía solo lee frases en inglés y en español. Las palabras de intervalo en español como *diaria*, *semanal*, *mensual* y *anual* se reconocen directamente, y un día del mes en español mantiene su ancla mensual.
 
 Los nombres de los días de la semana también se entienden en ambos idiomas. Una frase que nombra un día de la semana que ya pasó esta semana avanza a la próxima ocurrencia, así que `saturday evening` escrito un sábado por la tarde aterriza el próximo lunes a la hora indicada.
 

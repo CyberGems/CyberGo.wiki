@@ -14,9 +14,11 @@ No. No hay cuenta, no hay sincronización en la nube y no hay un panel web. Todo
 
 No. Tu agenda se almacena en una base de datos SQLite local gestionada por SQL.js, en la carpeta de datos de tu usuario. CyberGo no envía tus datos a un servidor. La única vez que la aplicación accede a la red es cuando haces clic en un enlace que se abre en tu navegador.
 
-## ¿Funciona en español?
+## ¿Qué idiomas admite la interfaz?
 
-Sí, toda la interfaz está disponible en inglés y español, incluida la ventana de recordatorios, el cajón de configuración y los menús contextuales de los campos editables. Eliges el idioma en **Configuración**, y Agregado rápido entiende frases en ambos idiomas.
+Toda la interfaz está en inglés, español, alemán, francés, italiano y portugués (Brasil), incluida la ventana de recordatorios, el cajón de configuración, el menú de la bandeja y los menús contextuales de los campos editables. Eliges el idioma en **Configuración**.
+
+El alemán, el francés, el italiano y el portugués no tienen revisor nativo registrado, así que su redacción está sin revisar hasta que alguien la corrija. Agregado rápido entiende frases en inglés y en español; el analizador de lenguaje natural todavía no lee alemán, francés, italiano ni portugués.
 
 ## ¿Qué opciones de recurrencia se admiten?
 

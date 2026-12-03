@@ -29,7 +29,7 @@ The installer is not digitally signed yet, so Windows SmartScreen may show a war
 
 On the first launch, CyberGo asks for two things:
 
-1. **Language**, English or Spanish
+1. **Language**, one of the six interface languages
 2. **Theme**, one of the three available
 
 After that, the main window opens with an empty agenda and a Quick Add field ready to use.

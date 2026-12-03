@@ -29,7 +29,7 @@ El instalador aún no está firmado digitalmente, así que Windows SmartScreen p
 
 En el primer lanzamiento, CyberGo pide dos cosas:
 
-1. **Idioma**, inglés o español
+1. **Idioma**, uno de los seis idiomas de la interfaz
 2. **Tema**, uno de los tres disponibles
 
 Después, la ventana principal se abre con una agenda vacía y un campo de Agregado rápido listo para usar.

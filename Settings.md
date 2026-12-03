@@ -12,7 +12,7 @@ Changes save as soon as you confirm them, and the drawer shows a short saved-sta
 
 | Option | Description |
 |---|---|
-| **Language** | English or Spanish. The whole interface, including the reminder window and the context menus, follows this choice |
+| **Language** | English, Spanish, German, French, Italian or Portuguese (Brazil). The whole interface, including the reminder window, the tray menu and the context menus, follows this choice |
 | **Theme** | Three themes: **CyberGo** (dark), **Gray** (a lower-contrast dark), and **Light** |
 | **Start with Windows** | Launches CyberGo when you sign in to Windows |
 | **Update notices** | Controls automatic update notices. The same switch is in About; manual checks and installs remain available when it is off |

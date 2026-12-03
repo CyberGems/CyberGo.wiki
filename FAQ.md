@@ -14,9 +14,11 @@ No. There is no account, no cloud sync, and no web dashboard. Everything runs on
 
 No. Your agenda is stored in a local SQLite database managed by SQL.js, in your user data folder. CyberGo does not send your data to a server. The only time the app reaches the network is when you click a link that opens in your browser.
 
-## Does it work in Spanish?
+## Which languages does the interface support?
 
-Yes, the entire interface is available in English and Spanish, including the reminder window, the settings drawer, and the context menus of editable fields. You choose the language in **Settings**, and Quick Add understands phrases in both languages.
+The entire interface ships in English, Spanish, German, French, Italian and Portuguese (Brazil), including the reminder window, the settings drawer, the tray menu and the context menus of editable fields. You choose the language in **Settings**.
+
+German, French, Italian and Portuguese have no native reviewer on record, so their wording is unverified until a speaker revises it. Quick Add understands phrases in English and Spanish; the natural-language parser does not read German, French, Italian or Portuguese yet.
 
 ## Which recurrence options are supported?
 

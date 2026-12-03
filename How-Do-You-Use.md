@@ -18,7 +18,7 @@ The fastest way to add something is **Quick Add**, the field at the top of the m
 | `Ir al super el 15 de cada mes` | A task that repeats on the 15th of every month |
 | `Team retro next Tuesday at 10` | An event on the coming Tuesday at 10:00 |
 
-Quick Add understands English and Spanish. When a phrase contains no date, it simply becomes a task with no due date, so you can always type the title first and refine it later.
+The interface ships in six languages (English, Spanish, German, French, Italian and Portuguese), and Quick Add understands English and Spanish. When a phrase contains no date, it simply becomes a task with no due date, so you can always type the title first and refine it later.
 
 ---
 

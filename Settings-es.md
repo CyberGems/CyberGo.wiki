@@ -12,7 +12,7 @@ Los cambios se guardan en cuanto los confirmas, y el cajón muestra una breve co
 
 | Opción | Descripción |
 |---|---|
-| **Idioma** | Inglés o español. Toda la interfaz, incluida la ventana de recordatorios y los menús contextuales, sigue esta elección |
+| **Idioma** | Inglés, español, alemán, francés, italiano o portugués (Brasil). Toda la interfaz, incluida la ventana de recordatorios, el menú de la bandeja y los menús contextuales, sigue esta elección |
 | **Tema** | Tres temas: **CyberGo** (oscuro), **Gris** (un oscuro de menor contraste) y **Claro** |
 | **Iniciar con Windows** | Lanza CyberGo al iniciar sesión en Windows |
 | **Avisos de actualización** | Controla los avisos automáticos. El mismo interruptor está en Acerca de; puedes buscar, descargar e instalar versiones manualmente aunque esté apagado |

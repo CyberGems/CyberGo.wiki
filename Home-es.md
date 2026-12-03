@@ -20,6 +20,7 @@ Aquí puedes conocer las funciones y el uso detallado de CyberGo.
 |---|---|
 | **Tareas y eventos** | Dos tipos de elementos con importancia, grupos, colores, notas y compatibilidad con todo el día |
 | **Agregado rápido** | Análisis de lenguaje natural en inglés y español, como `Pagar el agua cada 30 días` |
+| **Interfaz** | Inglés, español, alemán, francés, italiano y portugués (Brasil) |
 | **Recurrencia** | Intervalos diarios, semanales, mensuales y anuales, con anclajes de día mensuales y anuales, y análisis de fecha y hora local |
 | **Lista y calendario** | Dos vistas complementarias sobre los mismos datos, con anchos de columna persistentes |
 | **Ventana de recordatorios** | Estados de urgencia, multiselección, acciones rápidas y navegación completa por teclado |
@@ -51,6 +52,7 @@ La declaración completa de la app, con la lista de conexiones automáticas y c�
 ### Funciones principales
 - [Tareas y eventos](Tasks-and-Events-es): Tipos de elementos, campos y vistas
 - [Agregado rápido](Quick-Add-es): Entrada en lenguaje natural en inglés y español
+- [Configuración](Settings-es): Idioma, tema, recordatorios y seguridad
 - [Recordatorios](Reminders-es): La ventana de recordatorios, las acciones y la programación
 
 ### Configuración
