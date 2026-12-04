@@ -7,6 +7,7 @@
 
 **Primeros pasos**
 - [¿Cómo se usa CyberGo?](How-Do-You-Use-es)
+- [Idiomas y localización](Languages-and-Localization-es)
 
 **Funciones principales**
 - [Tareas y eventos](Tasks-and-Events-es)
@@ -28,6 +29,7 @@
 
 **Getting Started**
 - [How Do You Use CyberGo?](How-Do-You-Use)
+- [Languages and localization](Languages-and-Localization)
 
 **Core Features**
 - [Tasks and Events](Tasks-and-Events)
