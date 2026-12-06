@@ -80,9 +80,20 @@ npm run dev
 | `npm run build` | Compilar los paquetes de producción del renderizador y de Electron |
 | `npm run build:electron` | Ejecutar electron-builder con el directorio de salida predeterminado |
 | `npm run release:pre` | Ejecutar la validación y compilar un instalador NSIS de Windows con versión |
+| `npm run release:check` | Comparar los checksums de una release publicada con los archivos subidos |
 | `npm run assets` | Regenerar el icono de la bandeja y el sonido de notificación |
 
 `npm run release:pre` coloca los artefactos en un directorio temporal único e imprime la ruta exacta al terminar.
+
+### Verificar una release publicada
+
+`npm run release:check -- v0.1.0-alpha.10` comprueba una etiqueta; sin etiqueta comprueba la release publicada más reciente.
+
+El comando lee `SHA256SUMS.txt` de la release y compara cada hash con el SHA-256 que GitHub calculó para el archivo subido. Una descarga que no coincida con su checksum publicado hace fallar el comando.
+
+El flujo de la release ejecuta la misma comprobación después de subir los archivos, así que una discrepancia detiene la release antes de publicar el borrador.
+
+Una compilación local no es idéntica byte a byte a la publicada, porque las builds de Electron no son reproducibles. Verifica siempre contra los archivos publicados, nunca contra tu propia compilación.
 
 ---
 

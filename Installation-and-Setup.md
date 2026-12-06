@@ -80,9 +80,20 @@ npm run dev
 | `npm run build` | Build the production renderer and Electron bundles |
 | `npm run build:electron` | Run electron-builder with the default output directory |
 | `npm run release:pre` | Run validation and build a versioned Windows NSIS installer |
+| `npm run release:check` | Compare a published release's checksums with the uploaded files |
 | `npm run assets` | Regenerate the tray icon and the notification sound |
 
 `npm run release:pre` places the artifacts in a unique temporary directory and prints the exact path when it finishes.
+
+### Verifying a published release
+
+`npm run release:check -- v0.1.0-alpha.10` checks one tag; without a tag it checks the newest published release.
+
+The command reads `SHA256SUMS.txt` from the release and compares each hash with the SHA-256 that GitHub computed for the uploaded file. A download that would not match its published checksum fails the command.
+
+The release workflow runs the same check after uploading the assets, so a mismatch stops the release before the draft is published.
+
+A local build is not byte-identical to the published one, because Electron builds are not reproducible. Always verify against the published assets, never against your own build.
 
 ---
 
