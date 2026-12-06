@@ -27,12 +27,13 @@ El instalador aún no está firmado digitalmente, así que Windows SmartScreen p
 
 ## Primer arranque
 
-En el primer lanzamiento, CyberGo pide dos cosas:
+En el primer lanzamiento, un asistente de tres pasos recorre la configuración:
 
-1. **Idioma**, uno de los seis idiomas de la interfaz
-2. **Tema**, uno de los tres disponibles
+1. **Bienvenida**, donde eliges el idioma de la interfaz, el tema y el tinte de acento
+2. **Avisos**, donde ajustas dónde aparecen los avisos, el sonido y la opción de inicio con Windows
+3. **Listo**, con un recordatorio breve del agregado rápido, la pantalla de bloqueo y la bandeja
 
-Después, la ventana principal se abre con una agenda vacía y un campo de Agregado rápido listo para usar.
+Después, la ventana principal se abre con una agenda vacía y un campo de Agregado rápido listo para usar. Entonces aparece un consejo animado que explica cómo anclar el icono de la bandeja.
 
 ---
 

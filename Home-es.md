@@ -26,7 +26,7 @@ Aquí puedes conocer las funciones y el uso detallado de CyberGo.
 | **Ventana de recordatorios** | Estados de urgencia, multiselección, acciones rápidas y navegación completa por teclado |
 | **Seguridad** | Pantalla de bloqueo con contraseña o PIN, código de recuperación y un registro de accesos |
 | **Portabilidad de datos** | Importación y exportación CSV e ICS, además de copias de seguridad manuales y restauración |
-| **Personalización** | Tres temas, colocación consciente del monitor y una ventana de recordatorios siempre visible |
+| **Personalización** | Tres temas con tintes de acento, colocación consciente del monitor y una ventana de recordatorios siempre visible |
 
 ### Política de privacidad
 

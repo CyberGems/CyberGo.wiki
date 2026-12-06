@@ -26,7 +26,7 @@ Here you can learn about the functions and detailed usage of CyberGo.
 | **Reminder Window** | Urgency states, multi-selection, quick actions, and full keyboard navigation |
 | **Security** | Password or PIN lock screen, recovery code, and an access log |
 | **Data Portability** | CSV and ICS import and export, plus manual backups and restore |
-| **Customization** | Three themes, monitor-aware placement, and an always-on-top reminder window |
+| **Customization** | Three themes with accent tints, monitor-aware placement, and an always-on-top reminder window |
 
 ### Privacy policy
 
