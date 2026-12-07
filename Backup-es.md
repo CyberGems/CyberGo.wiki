@@ -2,7 +2,7 @@
 
 # Copias de seguridad
 
-CyberGo guarda tu agenda en una base de datos local, así que las copias son archivos normales en tu propio disco que puedes llevar a cualquier parte. Todo está en **Configuración → Datos**.
+CyberGo guarda tu agenda en una base de datos local, así que las copias son archivos normales en tu propio disco que puedes llevar a cualquier parte. Todo está en **Ajustes → Backup y datos**.
 
 ## Copias automáticas
 
@@ -23,7 +23,7 @@ CyberGo está en alfa, así que las funciones y los formatos de datos pueden cam
 
 ## Importar y exportar
 
-Estas acciones mueven elementos concretos y no toda la biblioteca, y están en la misma sección **Datos**:
+Estas acciones mueven elementos concretos y no toda la biblioteca, y están en la misma sección **Backup y datos**:
 
 | Acción | Formato |
 |---|---|
@@ -35,6 +35,6 @@ Las importaciones validan el archivo primero e informan de lo que se importó y 
 
 ## Relacionado
 
-- [Configuración](Settings-es) — la sección Datos y el resto de la configuración
+- [Configuración](Settings-es) — la sección Backup y datos y el resto de la configuración
 - [Instalación y configuración](Installation-and-Setup-es) — dónde viven tus datos
 - [Preguntas frecuentes](FAQ-es) — código de recuperación y advertencias de la alfa

@@ -95,4 +95,4 @@ The window remembers the size you give it, and opens it the same way every time.
 
 ## The preview
 
-**Settings**, then **Notifications**, offers a preview that shows the window with sample data before you have any real reminders. The preview is marked with a banner, and its actions are disabled so you can see the layout without affecting your agenda. It closes automatically after a few seconds.
+**Settings**, then **Reminders**, offers a preview that shows the window with sample data before you have any real reminders. The preview is marked with a banner, and its actions are disabled so you can see the layout without affecting your agenda. It closes automatically after a few seconds.

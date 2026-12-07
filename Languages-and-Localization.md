@@ -2,7 +2,7 @@
 
 # Languages and localization in CyberGo
 
-CyberGo can display its interface in several languages. This page explains the language target, how to switch, and what the translations cover.
+CyberGo ships in six languages. This page explains the language target, how to switch, and what the translations cover.
 
 The suite target is English, Spanish, German, French, Italian and Portuguese (Brazil). English is the reference locale and the fallback. Every app with a language catalog ships all six.
 
@@ -11,8 +11,8 @@ The suite target is English, Spanish, German, French, Italian and Portuguese (Br
 ## Change the interface language
 
 1. Open **Settings** in CyberGo.
-2. Select **Interface language** and choose the language you want.
-3. Apply the change. If the app asks for a restart, accept it.
+2. Select **Language** and choose the language you want.
+3. The change applies immediately, including the tray menu.
 
 The chosen language is stored in the app settings and stays active after the app closes.
 
@@ -24,7 +24,7 @@ The chosen language is stored in the app settings and stays active after the app
 - Tray menu entries and installer text when the installer offers a language selector.
 - Shortcut labels and help text that are part of the interface.
 
-User content is not translated. Article titles, notes, file names and clipboard items keep the language they were created in.
+User content is not translated. Titles, notes and group names you write stay in the language you used.
 
 ---
 
@@ -32,7 +32,7 @@ User content is not translated. Article titles, notes, file names and clipboard 
 
 - English is used when a translation is missing.
 - Dates and numbers follow the formatting rules of the selected language where the app supports them.
-- Screenshots in the README and wiki stay in English and Spanish. They are documentation assets, not a claim that the interface only supports two languages.
+- Screenshots are not shipped in the README or wiki yet. The shipped languages are listed above.
 
 ## Help translate
 

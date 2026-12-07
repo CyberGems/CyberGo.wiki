@@ -58,13 +58,14 @@ Los elementos llevan un nivel de **importancia**, un **grupo**, un **color** y *
 
 ## Mantén una copia de seguridad
 
-**Configuración → Datos → Crear copia ahora** crea una copia al instante, y CyberGo también puede hacer copias automáticas según una programación. Las copias son archivos normales en tu propio disco. Consulta [Copias de seguridad](Backup-es) para frecuencias, retención y restauración.
+**Ajustes → Backup y datos → Crear copia ahora** crea una copia al instante, y CyberGo también puede hacer copias automáticas según una programación. Las copias son archivos normales en tu propio disco. Consulta [Copias de seguridad](Backup-es) para frecuencias, retención y restauración.
 
 ## Blócalo cuando te alejas
 
-**Configuración**, luego **Seguridad**, te permite definir una contraseña o un PIN numérico. Hay dos niveles de bloqueo:
+**Ajustes**, luego **Seguridad**, te permite definir una contraseña o un PIN numérico. Hay tres niveles de bloqueo:
 
-- **Suave** bloquea la ventana principal pero sigue dejando aparecer los recordatorios
+- **Visible** muestra los recordatorios y su contenido aunque la app esté bloqueada
+- **Suave** deja pasar el aviso sin su contenido
 - **Duro** bloquea todo hasta que lo desbloquees
 
 También hay un código de recuperación, y un registro de accesos que anota tanto los intentos con éxito como los fallidos. Puedes desactivar el registro de accesos y borrarlo cuando quieras.

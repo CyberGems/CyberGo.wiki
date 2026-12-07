@@ -2,7 +2,7 @@
 
 # Backup
 
-CyberGo keeps your agenda in a local database, so backups are plain files on your own disk that you can copy anywhere. Everything is in **Settings → Data**.
+CyberGo keeps your agenda in a local database, so backups are plain files on your own disk that you can copy anywhere. Everything is in **Settings → Backup & data**.
 
 ## Automatic backups
 
@@ -23,7 +23,7 @@ CyberGo is in alpha, so features and data formats may change. Keep a recent back
 
 ## Import and export
 
-These actions move individual items rather than the whole library, and they live in the same **Data** section:
+These actions move individual items rather than the whole library, and they live in the same **Backup & data** section:
 
 | Action | Format |
 |---|---|
@@ -35,6 +35,6 @@ Imports validate the file first and report what was imported and what could not 
 
 ## Related
 
-- [Settings](Settings) — the Data section and the rest of the configuration
+- [Settings](Settings) — the Backup & data section and the rest of the configuration
 - [Installation & Setup](Installation-and-Setup) — where your data lives
 - [FAQ](FAQ) — recovery code and alpha caveats

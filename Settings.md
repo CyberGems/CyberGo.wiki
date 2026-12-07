@@ -20,7 +20,7 @@ Changes save as soon as you confirm them, and the drawer shows a short saved-sta
 
 ---
 
-## Notifications
+## Reminders
 
 ### Sound
 
@@ -63,7 +63,7 @@ The access log records successful unlocks and failed attempts. You can turn it o
 
 ---
 
-## Data
+## Backup & data
 
 ### Backups
 

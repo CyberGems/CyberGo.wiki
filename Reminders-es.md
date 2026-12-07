@@ -85,7 +85,7 @@ Los atajos se ignoran mientras escribes en un campo de texto.
 
 ## Colocación y comportamiento
 
-La ventana de recordatorios se puede colocar en cualquier monitor y en cualquiera de seis posiciones de pantalla, configuradas en **Configuración**. Puede seguir el monitor activo, es decir, aparece en la pantalla en la que estés trabajando. La ventana principal recuerda su propio tamaño y posición, y los restaura en el último monitor disponible cuando se reabre.
+La ventana de recordatorios se puede colocar en cualquier monitor y en cualquiera de seis posiciones de pantalla, configuradas en **Ajustes**. Puede seguir el monitor activo, es decir, aparece en la pantalla en la que estés trabajando. La ventana principal recuerda su propio tamaño y posición, y los restaura en el último monitor disponible cuando se reabre.
 
 **Siempre visible** es independiente de la configuración de colocación y se puede conmutar directamente desde la cabecera de la ventana de recordatorios.
 
@@ -95,4 +95,4 @@ La ventana recuerda el tamaño que le des, y lo abre igual cada vez. La posició
 
 ## La vista previa
 
-**Configuración**, luego **Notificaciones**, ofrece una vista previa que muestra la ventana con datos de ejemplo antes de que tengas recordatorios reales. La vista previa está marcada con un banner, y sus acciones están desactivadas para que puedas ver la disposición sin afectar a tu agenda. Se cierra automáticamente tras unos segundos.
+**Ajustes**, luego **Avisos**, ofrece una vista previa que muestra la ventana con datos de ejemplo antes de que tengas recordatorios reales. La vista previa está marcada con un banner, y sus acciones están desactivadas para que puedas ver la disposición sin afectar a tu agenda. Se cierra automáticamente tras unos segundos.

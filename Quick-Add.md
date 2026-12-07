@@ -22,7 +22,7 @@ Quick Add is the field at the top of the main window. Type a phrase in plain lan
 
 ## Recurrence in Quick Add
 
-Recurring phrases are recognized in both languages.
+Recurring phrases are recognized in all six interface languages.
 
 | Phrase | Recurrence |
 |---|---|

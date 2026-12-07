@@ -2,7 +2,7 @@
 
 # Atajos de teclado
 
-**Los atajos usan un modificador.** Todas las teclas de esta página llevan un solo modificador más una tecla; la captura rápida global (**Alt+G**) funciona desde cualquier punto de Windows sin necesidad de un segundo modificador.
+**Los atajos locales usan como máximo un modificador.** Algunas acciones documentadas usan una tecla de función, una tecla suelta o un gesto del puntero. Alt+G es el atajo global de captura rápida y funciona desde cualquier punto de Windows.
 
 ## Ventana principal
 

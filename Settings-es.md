@@ -2,7 +2,7 @@
 
 # Configuración
 
-Configuración se abre como un cajón con una navegación por iconos a la izquierda y el contenido de la sección a la derecha. Hay cuatro secciones: **General**, **Avisos**, **Seguridad** y **Backup y datos**.
+Ajustes se abre como un cajón con una navegación por iconos a la izquierda y el contenido de la sección a la derecha. Hay cuatro secciones: **General**, **Avisos**, **Seguridad** y **Backup y datos**.
 
 Los cambios se guardan en cuanto los confirmas, y el cajón muestra una breve confirmación de estado guardado para que sepas que el cambio se aplicó.
 
@@ -20,7 +20,7 @@ Los cambios se guardan en cuanto los confirmas, y el cajón muestra una breve co
 
 ---
 
-## Notificaciones
+## Avisos
 
 ### Sonido
 
@@ -63,7 +63,7 @@ El registro de accesos anota los desbloqueos con éxito y los intentos fallidos.
 
 ---
 
-## Datos
+## Backup y datos
 
 ### Copias de seguridad
 

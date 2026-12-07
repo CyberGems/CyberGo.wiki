@@ -22,7 +22,7 @@ Agregado rápido es el campo de la parte superior de la ventana principal. Escri
 
 ## Recurrencia en Agregado rápido
 
-Las frases repetitivas se reconocen en ambos idiomas.
+Las frases repetitivas se reconocen en los seis idiomas de la interfaz.
 
 | Frase | Recurrencia |
 |---|---|
@@ -43,7 +43,7 @@ También se puede añadir una fecha **hasta**, como `every Monday until 2026-12-
 
 ## Idioma
 
-Agregado rápido lee inglés, español, alemán, francés, italiano y portugués, los mismos seis idiomas en los que está la interfaz, y la aplicación sigue el idioma que elijas en **Configuración**. Las palabras de intervalo como *diaria*, *semanal*, *mensual*, *anual*, *täglich*, *hebdomadaire*, *mensile* y *mensal* se reconocen directamente, y un día del mes en cualquiera de los seis idiomas mantiene su ancla mensual.
+Agregado rápido lee inglés, español, alemán, francés, italiano y portugués, los mismos seis idiomas en los que está la interfaz, y la aplicación sigue el idioma que elijas en **Ajustes**. Las palabras de intervalo como *diaria*, *semanal*, *mensual*, *anual*, *täglich*, *hebdomadaire*, *mensile* y *mensal* se reconocen directamente, y un día del mes en cualquiera de los seis idiomas mantiene su ancla mensual.
 
 Los nombres de los días de la semana también se entienden en los seis idiomas, con o sin acentos. Una frase que nombra un día de la semana que ya pasó esta semana avanza a la próxima ocurrencia, así que `saturday evening` escrito un sábado por la tarde aterriza el próximo lunes a la hora indicada.
 

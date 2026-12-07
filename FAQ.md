@@ -4,7 +4,7 @@
 
 ## Is CyberGo really free?
 
-Yes. CyberGo is free and open source software under the GPLv3 license, including for commercial use. There are no ads, no telemetry, and no paid tier.
+Yes. CyberGo is free and open source software under the GPL-3.0-only license, including for commercial use. There are no ads, no analytics SDK, and no paid tier.
 
 ## Does CyberGo need an account?
 
@@ -12,7 +12,11 @@ No. There is no account, no cloud sync, and no web dashboard. Everything runs on
 
 ## Is my data sent anywhere?
 
-No. Your agenda is stored in a local SQLite database managed by SQL.js, in your user data folder. CyberGo does not send your data to a server. The only time the app reaches the network is when you click a link that opens in your browser.
+No. Your agenda is stored in a local SQLite database managed by SQL.js, in your user data folder. CyberGo does not send your agenda data to a server.
+
+It checks the public GitHub releases list 20 seconds after launch and then every six hours to show update information. That request carries no agenda data, but GitHub sees your IP address.
+
+Files are downloaded only after you choose Update now. Opening a link in the app uses your browser and is your own action. The full list is in PRIVACY.md.
 
 ## Which languages does the interface support?
 
@@ -26,7 +30,7 @@ Daily, weekly, monthly, and yearly. The interval field sets how many periods pas
 
 ## What happens if the local database file is damaged?
 
-The app still starts. CyberGo restores the newest usable backup, and a notice at the top of the workspace tells you what the recovery had to do. The damaged file is always kept aside, next to the database, so the bytes it held are never thrown away. If no backup can be used, a fresh agenda is started instead.
+The app still starts. CyberGo restores the newest usable backup, and a notice at the top of the workspace tells you what the recovery had to do. CyberGo tries to keep the damaged file next to the database before recovering. If the file cannot be read or copied, the app starts an empty agenda and says so in the notice. If no backup can be used, a fresh agenda is started instead.
 
 The local database also records its own version, so a future update can add fields to it without breaking an existing installation.
 
@@ -40,15 +44,15 @@ Yes. The item table, the command palette, and the reminder window are all fully 
 
 ## The reminder window appears on the wrong monitor, how do I fix it?
 
-Go to **Settings**, then **Notifications**, and either pick a specific monitor or select the active monitor so it follows the display you are working on. The main window also remembers its size and position and restores them on the last available monitor.
+Go to **Settings**, then **Reminders**, and either pick a specific monitor or select the active monitor so it follows the display you are working on. The main window also remembers its size and position and restores them on the last available monitor.
 
 ## Can I import my existing calendar?
 
-Yes. **Settings**, then **Data**, exports your agenda to CSV and imports both CSV and ICS. Imports validate the file and report what was read, so a malformed file does not silently corrupt your agenda.
+Yes. **Settings**, then **Backup & data**, exports your agenda to CSV and imports both CSV and ICS. Imports validate the file and report what was read, so a malformed file does not silently corrupt your agenda.
 
 ## How do I back up my data?
 
-**Settings**, then **Data**, offers an automatic backup on a schedule, a manual **Back up now** button, and a restore action for any backup you have. Backups are plain files on your own disk. See [Backup](Backup) for the full behavior of each option.
+**Settings**, then **Backup & data**, offers an automatic backup on a schedule, a manual **Back up now** button, and a restore action for any backup you have. Backups are plain files on your own disk. See [Backup](Backup) for the full behavior of each option.
 
 ## What happens if I forget my password or PIN?
 

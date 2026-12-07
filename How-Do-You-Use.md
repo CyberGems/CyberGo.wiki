@@ -58,13 +58,14 @@ Items carry an **importance** level, a **group**, a **color**, and **notes**. Gr
 
 ## Keep a backup
 
-**Settings → Data → Back up now** creates a copy immediately, and CyberGo can also back up automatically on a schedule. Backups are plain files on your own disk. See [Backup](Backup) for frequencies, retention and restore.
+**Settings → Backup & data → Back up now** creates a copy immediately, and CyberGo can also back up automatically on a schedule. Backups are plain files on your own disk. See [Backup](Backup) for frequencies, retention and restore.
 
 ## Lock it when you step away
 
-**Settings**, then **Security**, lets you set a password or a numeric PIN. Two lock levels are available:
+**Settings**, then **Security**, lets you set a password or a numeric PIN. Three lock levels are available:
 
-- **Soft** blocks the main window but still lets reminders appear
+- **Visible** shows reminders and their content, even while the app is locked
+- **Soft** lets the alert through without its content
 - **Hard** locks everything until you unlock it
 
 There is also a recovery code, and an access log that records both successful and failed unlock attempts. You can turn the access log off and clear it at any time.

@@ -2,7 +2,7 @@
 
 # Keyboard Shortcuts
 
-**Shortcuts use one modifier.** Every key on this page takes a single modifier plus a key; the global quick capture (**Alt+G**) works from anywhere in Windows without borrowing a second one.
+**Local shortcuts use one modifier at most.** A few documented actions use a function key, a single key or a pointer gesture. Alt+G is the global quick-capture hotkey and works from anywhere in Windows.
 
 ## Main window
 

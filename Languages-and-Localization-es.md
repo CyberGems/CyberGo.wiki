@@ -2,7 +2,7 @@
 
 # Idiomas y localización en CyberGo
 
-CyberGo puede mostrar su interfaz en varios idiomas. Esta página explica la meta de idiomas, cómo cambiarlos y qué cubren las traducciones.
+CyberGo se distribuye en seis idiomas. Esta página explica la meta de idiomas, cómo cambiarlos y qué cubren las traducciones.
 
 La meta de la suite es inglés, español, alemán, francés, italiano y portugués (Brasil). El inglés es la referencia y la reserva. Todas las apps con catálogo de idiomas incluyen los seis.
 
@@ -11,8 +11,8 @@ La meta de la suite es inglés, español, alemán, francés, italiano y portugu�
 ## Cambiar el idioma de la interfaz
 
 1. Abre **Ajustes** en CyberGo.
-2. Selecciona **Idioma de la interfaz** y elige el idioma que quieras.
-3. Aplica el cambio. Si la app pide reiniciarse, acéptalo.
+2. Selecciona **Idioma** y elige el idioma que quieras.
+3. El cambio se aplica enseguida, incluido el menú de bandeja.
 
 El idioma elegido se guarda en la configuración de la app y sigue activo después de cerrarla.
 

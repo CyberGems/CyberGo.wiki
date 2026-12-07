@@ -6,7 +6,9 @@
 
 <h1 align="center">¡Bienvenido al wiki de CyberGo!</h1>
 
-**CyberGo** es una agenda centrada en la privacidad para Windows que mantiene tareas, eventos y recordatorios en un solo lugar. Almacena todos los datos 100 % en local con SQL.js (SQLite compilado a WebAssembly), sin nube, sin cuentas y sin rastreo. Sus funciones incluyen agregado rápido en lenguaje natural, recurrencia diaria, semanal, mensual y anual, una ventana de recordatorios dedicada, y una pantalla de bloqueo con contraseña o PIN.
+**CyberGo** es una agenda centrada en la privacidad para Windows que mantiene tareas, eventos y recordatorios en un solo lugar. Almacena todos los datos 100 % en local con SQL.js (SQLite compilado a WebAssembly), sin nube y sin cuentas. La única petición automática es la consulta pública de versiones descrita en PRIVACY.es.md.
+
+Sus funciones incluyen agregado rápido en lenguaje natural, recurrencia diaria, semanal, mensual y anual, una ventana de recordatorios dedicada, y una pantalla de bloqueo con contraseña o PIN.
 
 Aquí puedes conocer las funciones y el uso detallado de CyberGo.
 
@@ -40,7 +42,7 @@ La declaración completa de la app, con la lista de conexiones automáticas y c�
 2. Ejecuta el instalador
 3. Elige tu idioma y tema
 4. Crea una tarea o evento con **Nuevo elemento**, o escribe una frase en **Agregado rápido**
-5. Configura recordatorios, seguridad y copias de seguridad en **Configuración**
+5. Configura recordatorios, seguridad y copias de seguridad en **Ajustes**
 
 ---
 
@@ -71,11 +73,11 @@ La declaración completa de la app, con la lista de conexiones automáticas y c�
 Si CyberGo te resulta útil, ayuda a que otra gente lo descubra:
 
 <p align="center">
-  <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcybergo%2F&title=CyberGo%20%E2%80%94%20agenda%20gratuita%20y%20de%20c%C3%B3digo%20abierto%20para%20Windows"><img src="https://img.shields.io/badge/Share_on_Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Compartir en Reddit" /></a>
-  &nbsp;<a href="https://twitter.com/intent/tweet?text=CyberGo%20%E2%80%94%20agenda%20gratuita%20y%20de%20c%C3%B3digo%20abierto%20para%20Windows&url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcybergo%2F"><img src="https://img.shields.io/badge/Share_on_X-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="Compartir en X" /></a>
-  &nbsp;<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcybergems.org%2Fapps%2Fcybergo%2F"><img src="https://img.shields.io/badge/Share_on_Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Compartir en Facebook" /></a>
-  &nbsp;<a href="mailto:?subject=CyberGo%20%E2%80%94%20agenda%20gratuita%20y%20de%20c%C3%B3digo%20abierto%20para%20Windows&body=CyberGo%20%E2%80%94%20agenda%20gratuita%20y%20de%20c%C3%B3digo%20abierto%20para%20Windows%20https%3A%2F%2Fcybergems.org%2Fapps%2Fcybergo%2F"><img src="https://img.shields.io/badge/Share_by_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Compartir por correo" /></a>
-  &nbsp;<a href="https://t.me/share/url?url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcybergo%2F&text=CyberGo%20%E2%80%94%20agenda%20gratuita%20y%20de%20c%C3%B3digo%20abierto%20para%20Windows"><img src="https://img.shields.io/badge/Share_on_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Compartir en Telegram" /></a>
-  &nbsp;<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcybergo%2F"><img src="https://img.shields.io/badge/Share_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Compartir en LinkedIn" /></a>
+  <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2FCyberGems%2FCyberGo&title=CyberGo%20%E2%80%94%20agenda%20gratuita%20y%20de%20c%C3%B3digo%20abierto%20para%20Windows"><img src="https://img.shields.io/badge/Share_on_Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Compartir en Reddit" /></a>
+  &nbsp;<a href="https://twitter.com/intent/tweet?text=CyberGo%20%E2%80%94%20agenda%20gratuita%20y%20de%20c%C3%B3digo%20abierto%20para%20Windows&url=https%3A%2F%2Fgithub.com%2FCyberGems%2FCyberGo"><img src="https://img.shields.io/badge/Share_on_X-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="Compartir en X" /></a>
+  &nbsp;<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgithub.com%2FCyberGems%2FCyberGo"><img src="https://img.shields.io/badge/Share_on_Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Compartir en Facebook" /></a>
+  &nbsp;<a href="mailto:?subject=CyberGo%20%E2%80%94%20agenda%20gratuita%20y%20de%20c%C3%B3digo%20abierto%20para%20Windows&body=CyberGo%20%E2%80%94%20agenda%20gratuita%20y%20de%20c%C3%B3digo%20abierto%20para%20Windows%20https%3A%2F%2Fgithub.com%2FCyberGems%2FCyberGo"><img src="https://img.shields.io/badge/Share_by_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Compartir por correo" /></a>
+  &nbsp;<a href="https://t.me/share/url?url=https%3A%2F%2Fgithub.com%2FCyberGems%2FCyberGo&text=CyberGo%20%E2%80%94%20agenda%20gratuita%20y%20de%20c%C3%B3digo%20abierto%20para%20Windows"><img src="https://img.shields.io/badge/Share_on_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Compartir en Telegram" /></a>
+  &nbsp;<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2FCyberGems%2FCyberGo"><img src="https://img.shields.io/badge/Share_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Compartir en LinkedIn" /></a>
 </p>
 

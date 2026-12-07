@@ -6,7 +6,9 @@
 
 <h1 align="center">Welcome to the CyberGo Wiki!</h1>
 
-**CyberGo** is a privacy-focused agenda for Windows that keeps tasks, events, and reminders in one focused place. It stores all data 100% locally using SQL.js (SQLite compiled to WebAssembly), with no cloud, no accounts, and no tracking. Features include natural-language quick add, daily, weekly, monthly and yearly recurrence, a dedicated reminder window, and a password or PIN lock screen.
+**CyberGo** is a privacy-focused agenda for Windows that keeps tasks, events, and reminders in one focused place. It stores all data 100% locally using SQL.js (SQLite compiled to WebAssembly), with no cloud and no accounts. The only automatic request is the public releases check described in PRIVACY.md.
+
+Features include natural-language quick add, daily, weekly, monthly and yearly recurrence, a dedicated reminder window, and a password or PIN lock screen.
 
 Here you can learn about the functions and detailed usage of CyberGo.
 
@@ -71,11 +73,11 @@ The full per-app statement, including the list of automatic connections and how 
 If CyberGo is useful to you, help other people discover it:
 
 <p align="center">
-  <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcybergo%2F&title=CyberGo%20%E2%80%94%20free%20%26%20open-source%20desktop%20agenda%20for%20Windows"><img src="https://img.shields.io/badge/Share_on_Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Share on Reddit" /></a>
-  &nbsp;<a href="https://twitter.com/intent/tweet?text=CyberGo%20%E2%80%94%20free%20%26%20open-source%20desktop%20agenda%20for%20Windows&url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcybergo%2F"><img src="https://img.shields.io/badge/Share_on_X-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="Share on X" /></a>
-  &nbsp;<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcybergems.org%2Fapps%2Fcybergo%2F"><img src="https://img.shields.io/badge/Share_on_Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Share on Facebook" /></a>
-  &nbsp;<a href="mailto:?subject=CyberGo%20%E2%80%94%20free%20%26%20open-source%20desktop%20agenda%20for%20Windows&body=CyberGo%20%E2%80%94%20free%20%26%20open-source%20desktop%20agenda%20for%20Windows%20https%3A%2F%2Fcybergems.org%2Fapps%2Fcybergo%2F"><img src="https://img.shields.io/badge/Share_by_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Share by Email" /></a>
-  &nbsp;<a href="https://t.me/share/url?url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcybergo%2F&text=CyberGo%20%E2%80%94%20free%20%26%20open-source%20desktop%20agenda%20for%20Windows"><img src="https://img.shields.io/badge/Share_on_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Share on Telegram" /></a>
-  &nbsp;<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcybergo%2F"><img src="https://img.shields.io/badge/Share_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Share on LinkedIn" /></a>
+  <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2FCyberGems%2FCyberGo&title=CyberGo%20%E2%80%94%20free%20%26%20open-source%20desktop%20agenda%20for%20Windows"><img src="https://img.shields.io/badge/Share_on_Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Share on Reddit" /></a>
+  &nbsp;<a href="https://twitter.com/intent/tweet?text=CyberGo%20%E2%80%94%20free%20%26%20open-source%20desktop%20agenda%20for%20Windows&url=https%3A%2F%2Fgithub.com%2FCyberGems%2FCyberGo"><img src="https://img.shields.io/badge/Share_on_X-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="Share on X" /></a>
+  &nbsp;<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgithub.com%2FCyberGems%2FCyberGo"><img src="https://img.shields.io/badge/Share_on_Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Share on Facebook" /></a>
+  &nbsp;<a href="mailto:?subject=CyberGo%20%E2%80%94%20free%20%26%20open-source%20desktop%20agenda%20for%20Windows&body=CyberGo%20%E2%80%94%20free%20%26%20open-source%20desktop%20agenda%20for%20Windows%20https%3A%2F%2Fgithub.com%2FCyberGems%2FCyberGo"><img src="https://img.shields.io/badge/Share_by_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Share by Email" /></a>
+  &nbsp;<a href="https://t.me/share/url?url=https%3A%2F%2Fgithub.com%2FCyberGems%2FCyberGo&text=CyberGo%20%E2%80%94%20free%20%26%20open-source%20desktop%20agenda%20for%20Windows"><img src="https://img.shields.io/badge/Share_on_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Share on Telegram" /></a>
+  &nbsp;<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2FCyberGems%2FCyberGo"><img src="https://img.shields.io/badge/Share_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Share on LinkedIn" /></a>
 </p>
 

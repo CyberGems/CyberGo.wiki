@@ -17,7 +17,7 @@ CyberGo funciona desde el área de notificación. El icono de la bandeja abre el
 | **Avisos** | Abre la vista de recordatorios. |
 | **Bloquear** | Bloquea la app al momento. Sin contraseña configurada, la fila muestra **Bloquear (sin contraseña)** y aparece desactivada, con el mismo texto como información emergente. |
 | **Ayuda** | Abre el panel de ayuda descrito abajo. |
-| **Más de CyberGems** | Abre el panel del suite. Se oculta cuando las recomendaciones del suite están desactivadas. |
+| **Más de CyberGems** | Abre el panel del suite. |
 | **Salir** | Cierra CyberGo. |
 
 ---
@@ -59,5 +59,5 @@ El consejo aparece una vez. Su casilla **No mostrar más** empieza marcada, así
 
 ## Configuración relacionada
 
-- **Iniciar minimizado** mantiene los arranques por inicio de sesión en la bandeja.
+- **Minimizar a la bandeja** mantiene CyberGo en segundo plano al cerrar la ventana. **Iniciar con Windows** lo lanza al iniciar sesión. No hay un ajuste de inicio minimizado.
 - **Atajo global** muestra u oculta CyberGo. Consulta [Atajos de teclado](Keyboard-Shortcuts-es) y [Configuración](Settings-es).

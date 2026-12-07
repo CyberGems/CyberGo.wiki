@@ -17,7 +17,7 @@ CyberGo runs from the notification area. The tray icon opens the suite-standard 
 | **Reminders** | Opens the reminders view. |
 | **Lock** | Locks the app immediately. Without a password configured, the row reads **Lock (no password set)** and is disabled, with the same text as a tooltip. |
 | **Help** | Opens the help flyout described below. |
-| **More from CyberGems** | Opens the suite flyout. Hidden when suite recommendations are turned off. |
+| **More from CyberGems** | Opens the suite flyout. |
 | **Exit** | Closes CyberGo. |
 
 ---
@@ -59,5 +59,5 @@ The tip appears once. Its **Don't show again** row starts checked, so dismissing
 
 ## Related Settings
 
-- **Start minimized** keeps sign-in launches in the tray.
+- **Minimize to tray** keeps CyberGo in the background when you close the window. **Start with Windows** launches it at sign-in. There is no start-minimized setting.
 - **Global hotkey** shows or hides CyberGo. See [Keyboard Shortcuts](Keyboard-Shortcuts) and [Settings](Settings).

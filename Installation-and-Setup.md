@@ -47,9 +47,9 @@ After that, the main window opens with an empty agenda and a Quick Add field rea
 
 **Settings**, then **Security**, lets you set a password or a numeric PIN. Write down the recovery code when it is shown, because it is displayed only once.
 
-### Notifications
+### Reminders
 
-**Settings**, then **Notifications**, is where you choose the sound, the monitor for the reminder window, its position on the screen, and whether it stays always on top. Use the preview to check the placement before a real reminder arrives.
+**Settings**, then **Reminders**, is where you choose the sound, the monitor for the reminder window, its position on the screen, and whether it stays always on top. Use the preview to check the placement before a real reminder arrives.
 
 ### Update notices
 
@@ -79,15 +79,15 @@ npm run dev
 | `npm test` | Run the shared, renderer, and Electron tests |
 | `npm run build` | Build the production renderer and Electron bundles |
 | `npm run build:electron` | Run electron-builder with the default output directory |
-| `npm run release:pre` | Run validation and build a versioned Windows NSIS installer |
+| `npm run release:pre` | Run validation and build the Windows NSIS installer and portable executable in a temporary directory |
 | `npm run release:check` | Compare a published release's checksums with the uploaded files |
 | `npm run assets` | Regenerate the tray icon and the notification sound |
 
-`npm run release:pre` places the artifacts in a unique temporary directory and prints the exact path when it finishes.
+`npm run release:pre` places both artifacts in a unique temporary directory and prints the exact path when it finishes.
 
 ### Verifying a published release
 
-`npm run release:check -- v0.1.0-alpha.10` checks one tag; without a tag it checks the newest published release.
+`npm run release:check -- {version-tag}` checks one tag; with no tag it checks the newest published release.
 
 The command reads `SHA256SUMS.txt` from the release and compares each hash with the SHA-256 that GitHub computed for the uploaded file. A download that would not match its published checksum fails the command.
 

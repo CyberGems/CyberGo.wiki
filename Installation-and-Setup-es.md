@@ -41,19 +41,19 @@ Después, la ventana principal se abre con una agenda vacía y un campo de Agreg
 
 ### Iniciar con Windows
 
-**Configuración**, luego **General**, activa el lanzamiento de CyberGo al iniciar sesión en Windows.
+**Ajustes**, luego **General**, activa el lanzamiento de CyberGo al iniciar sesión en Windows.
 
 ### Pantalla de bloqueo
 
-**Configuración**, luego **Seguridad**, te permite definir una contraseña o un PIN numérico. Anota el código de recuperación cuando se muestre, porque solo aparece una vez.
+**Ajustes**, luego **Seguridad**, te permite definir una contraseña o un PIN numérico. Anota el código de recuperación cuando se muestre, porque solo aparece una vez.
 
-### Notificaciones
+### Avisos
 
-**Configuración**, luego **Notificaciones**, es donde eliges el sonido, el monitor para la ventana de recordatorios, su posición en la pantalla y si permanece siempre visible. Usa la vista previa para comprobar la colocación antes de que llegue un recordatorio real.
+**Ajustes**, luego **Avisos**, es donde eliges el sonido, el monitor para la ventana de recordatorios, su posición en la pantalla y si permanece siempre visible. Usa la vista previa para comprobar la colocación antes de que llegue un recordatorio real.
 
 ### Avisos de actualización
 
-**Configuración → General → Avisos de actualización** controla los avisos automáticos. **Acerca de** busca actualizaciones a petición y muestra el resultado, incluso con los avisos apagados. Puedes volver a abrir un aviso pendiente desde la barra de título.
+**Ajustes → General → Avisos de actualización** controla los avisos automáticos. **Acerca de** busca actualizaciones a petición y muestra el resultado, incluso con los avisos apagados. Puedes volver a abrir un aviso pendiente desde la barra de título.
 
 1. El aviso flotante muestra un adelanto de las notas de la versión. Elige **Ver en GitHub**, **Omitir versión**, **Más tarde** o **Actualizar ahora**.
 2. Al elegir **Actualizar ahora**, el aviso muestra el progreso. Puedes continuar en segundo plano o cancelar la descarga.
@@ -79,15 +79,15 @@ npm run dev
 | `npm test` | Ejecutar las pruebas compartidas, del renderizador y de Electron |
 | `npm run build` | Compilar los paquetes de producción del renderizador y de Electron |
 | `npm run build:electron` | Ejecutar electron-builder con el directorio de salida predeterminado |
-| `npm run release:pre` | Ejecutar la validación y compilar un instalador NSIS de Windows con versión |
+| `npm run release:pre` | Ejecutar la validación y compilar el instalador NSIS y el ejecutable portable de Windows en un directorio temporal |
 | `npm run release:check` | Comparar los checksums de una release publicada con los archivos subidos |
 | `npm run assets` | Regenerar el icono de la bandeja y el sonido de notificación |
 
-`npm run release:pre` coloca los artefactos en un directorio temporal único e imprime la ruta exacta al terminar.
+`npm run release:pre` coloca ambos artefactos en un directorio temporal único e imprime la ruta exacta al terminar.
 
 ### Verificar una release publicada
 
-`npm run release:check -- v0.1.0-alpha.10` comprueba una etiqueta; sin etiqueta comprueba la release publicada más reciente.
+`npm run release:check -- {version-tag}` comprueba una etiqueta; sin etiqueta comprueba la release publicada más reciente.
 
 El comando lee `SHA256SUMS.txt` de la release y compara cada hash con el SHA-256 que GitHub calculó para el archivo subido. Una descarga que no coincida con su checksum publicado hace fallar el comando.
 
