@@ -16,6 +16,7 @@ Los cambios se guardan en cuanto los confirmas, y el cajón muestra una breve co
 | **Tema** | Tres temas: **CyberGo** (oscuro), **Gris** (un oscuro de menor contraste) y **Claro** |
 | **Tinte de acento** | Cambia el color de acento sin editar el tema. Cada tinte está medido para el contraste; **Gris** conserva su neutro |
 | **Iniciar con Windows** | Lanza CyberGo al iniciar sesión en Windows |
+| **Iniciar minimizado** | Abre CyberGo en la bandeja en vez de la ventana cuando Windows lo inicia al iniciar sesión. Aparece cuando Iniciar con Windows está activo |
 | **Avisos de actualización** | Controla los avisos automáticos. El mismo interruptor está en Acerca de; puedes buscar, descargar e instalar versiones manualmente aunque esté apagado |
 
 ---

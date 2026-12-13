@@ -16,6 +16,7 @@ Changes save as soon as you confirm them, and the drawer shows a short saved-sta
 | **Theme** | Three themes: **CyberGo** (dark), **Gray** (a lower-contrast dark), and **Light** |
 | **Accent tint** | Changes the accent colour without editing the theme. Each tint is measured for contrast; **Gray** keeps its neutral |
 | **Start with Windows** | Launches CyberGo when you sign in to Windows |
+| **Start minimized** | Opens CyberGo in the tray instead of the window when Windows starts it at sign-in. Shown once Start with Windows is on |
 | **Update notices** | Controls automatic update notices. The same switch is in About; manual checks and installs remain available when it is off |
 
 ---
