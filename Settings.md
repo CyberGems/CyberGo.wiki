@@ -8,6 +8,22 @@ Changes save as soon as you confirm them, and the drawer shows a short saved-sta
 
 ---
 
+## Searching settings
+
+The settings drawer has a search field at the top of the navigation column. It stays visible while the sections scroll, and it takes focus when Settings opens.
+
+Type a word or part of a word to filter every section in place. Matching is case- and accent-insensitive, and every word you type must match the same setting.
+
+- The search covers option labels, hints, help text, option names and section titles.
+- It never searches current values, file paths, secrets or your agenda data.
+- Only controls available right now can match, so conditional fields appear when their parent switch is on.
+- Results keep their original section order, with a result count and a message when nothing matches.
+- Matching controls stay visible and editable; clearing the search restores the full view.
+
+Press `Ctrl+F` to focus and select the search field from anywhere in Settings. `Escape` clears a non-empty query first and keeps Settings open; a second `Escape` closes the drawer.
+
+---
+
 ## General
 
 | Option | Description |

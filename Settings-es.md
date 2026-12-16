@@ -8,6 +8,22 @@ Los cambios se guardan en cuanto los confirmas, y el cajón muestra una breve co
 
 ---
 
+## Buscar ajustes
+
+El cajón de configuración tiene un campo de búsqueda en la parte superior de la columna de navegación. Permanece visible mientras se desplazan las secciones, y recibe el foco al abrir Ajustes.
+
+Escribe una palabra o parte de una palabra para filtrar todas las secciones en el sitio. La búsqueda no distingue mayúsculas ni acentos, y todas las palabras deben coincidir en el mismo ajuste.
+
+- La búsqueda cubre las etiquetas de las opciones, las pistas, los textos de ayuda, los nombres de las opciones y los títulos de las secciones.
+- Nunca busca valores actuales, rutas de archivo, secretos ni los datos de tu agenda.
+- Solo pueden coincidir los controles disponibles en ese momento, así que los campos condicionales aparecen cuando su interruptor principal está activo.
+- Los resultados conservan el orden original de las secciones, con un contador de resultados y un mensaje cuando no hay coincidencias.
+- Los controles que coinciden siguen visibles y editables; al limpiar la búsqueda se restaura la vista completa.
+
+Pulsa `Ctrl+F` para enfocar y seleccionar el campo de búsqueda desde cualquier parte de Ajustes. `Escape` limpia primero una consulta no vacía y mantiene Ajustes abierto; un segundo `Escape` cierra el cajón.
+
+---
+
 ## General
 
 | Opción | Descripción |

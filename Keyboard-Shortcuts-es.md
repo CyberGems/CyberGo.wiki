@@ -26,6 +26,17 @@ La paleta de comandos puede crear un evento o una tarea, abrir la ventana de rec
 
 ---
 
+## Configuración
+
+| Atajo | Acción |
+|---|---|
+| `Ctrl+F` | Enfocar y seleccionar el campo de búsqueda de ajustes |
+| `Escape` | Limpiar primero una consulta no vacía, o cerrar Configuración cuando no hay consulta |
+| `Entrar` / `Espacio` | Activar el botón o interruptor enfocado |
+| `Tab` | Mover el foco por los controles dentro del cajón de configuración |
+
+---
+
 ## Ventana de recordatorios
 
 | Atajo | Acción |
@@ -73,4 +84,4 @@ Todos los modales siguen las mismas dos reglas:
 | `Entrar` | Confirmar la acción enfocada |
 | `Escape` | Cerrar el modal sin guardar |
 
-La pista de cada uno se muestra en la interfaz, y `Escape` siempre está disponible.
+La pista de cada uno se muestra en la interfaz, y `Escape` siempre está disponible. En Configuración, `Escape` se aplica por capas: la primera pulsación limpia una consulta de búsqueda no vacía, y la siguiente cierra el cajón.

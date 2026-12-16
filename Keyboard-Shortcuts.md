@@ -26,6 +26,17 @@ The command palette can create an event or a task, open the reminder window, ope
 
 ---
 
+## Settings
+
+| Shortcut | Action |
+|---|---|
+| `Ctrl+F` | Focus and select the settings search field |
+| `Escape` | Clear a non-empty search query first, or close Settings when the query is empty |
+| `Enter` / `Space` | Activate the focused button or switch |
+| `Tab` | Move focus through the controls inside the settings drawer |
+
+---
+
 ## Reminder window
 
 | Shortcut | Action |
@@ -73,4 +84,4 @@ Every modal follows the same two rules:
 | `Enter` | Confirm the focused action |
 | `Escape` | Close the modal without saving |
 
-The hint for each is shown in the interface, and `Escape` is always available.
+The hint for each is shown in the interface, and `Escape` is always available. Settings layers `Escape` over this rule: the first press clears a non-empty search query, and the next closes the drawer.
