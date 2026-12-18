@@ -4,10 +4,17 @@
 
 **Local shortcuts use one modifier at most.** A few documented actions use a function key, a single key or a pointer gesture. Alt+G is the global quick-capture hotkey and works from anywhere in Windows.
 
+## Keyboard shortcuts sheet
+
+The shortcuts sheet lists every CyberGo shortcut by group, including the global quick-capture hotkey. Open it with `Ctrl+/`, from **More → Help → Keyboard shortcuts** in the title bar, or from the tray **Help → Keyboard shortcuts** entry.
+
+The sheet supports search, filters entries as you type, and clears the query before closing with `Escape`. Close it with `Escape`, its close button, or a click outside.
+
 ## Main window
 
 | Shortcut | Action |
 |---|---|
+| `Ctrl+/` | Open the keyboard shortcuts sheet |
 | `Ctrl+K` | Open or close the command palette |
 | `F1` | Open the About dialog |
 | `Ctrl` + `click` | Add or remove an item from the selection |
