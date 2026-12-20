@@ -22,6 +22,7 @@ La hoja admite búsqueda, filtra las entradas mientras escribes y limpia la cons
 | `Entrar` | Abrir el elemento seleccionado, o confirmar la acción enfocada |
 | `Escape` | Cerrar el modal actual, o cancelar la acción actual |
 | `Espacio` | Marcar o desmarcar la fila enfocada en la tabla de elementos |
+| `Mayús` + `F10` o la tecla `Menú` | Abrir el menú contextual del elemento, elemento del calendario o campo enfocado |
 | `Mayús` + `↑` / `↓` | Extender la selección a la fila enfocada |
 | `Ctrl` + `A` | Seleccionar todas las filas de la lista, o borrar la selección |
 | `Supr` | Eliminar las filas seleccionadas |
@@ -54,6 +55,7 @@ La paleta de comandos puede crear un evento o una tarea, abrir la ventana de rec
 | `Entrar` | Abrir el recordatorio seleccionado |
 | `Supr` / `Retroceso` | Descartar el recordatorio seleccionado |
 | `Ctrl+A` | Seleccionar todos los recordatorios, o borrar la selección |
+| `Mayús` + `F10` o la tecla `Menú` | Abrir el menú contextual del recordatorio enfocado |
 | `Ctrl+clic` | Añadir o quitar un elemento de la selección |
 | Arrastrar un rectángulo | Seleccionar cada recordatorio que toque |
 | `Doble clic` | Abrir el elemento en la ventana principal |
@@ -75,6 +77,7 @@ La paleta de comandos puede crear un evento o una tarea, abrir la ventana de rec
 |---|---|
 | `←` `→` `↑` `↓` | Mover el foco entre los días |
 | `Entrar` o `Espacio` | Crear un elemento en el día enfocado |
+| `Mayús` + `F10` o la tecla `Menú` | Abrir el menú contextual del elemento enfocado del calendario |
 | Doble clic en un día | Crear un elemento en ese día |
 | Doble clic en un elemento | Abrirlo |
 

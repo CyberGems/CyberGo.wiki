@@ -22,6 +22,7 @@ The sheet supports search, filters entries as you type, and clears the query bef
 | `Enter` | Open the selected item, or confirm the focused action |
 | `Escape` | Close the current modal, or cancel the current action |
 | `Space` | Mark or unmark the focused row in the item table |
+| `Shift` + `F10` or the `Menu` key | Open the context menu for the focused item, calendar item, or field |
 | `Shift` + `↑` / `↓` | Extend the selection to the focused row |
 | `Ctrl` + `A` | Select every row of the list, or clear the selection |
 | `Delete` | Delete the selected rows |
@@ -54,6 +55,7 @@ The command palette can create an event or a task, open the reminder window, ope
 | `Enter` | Open the selected reminder |
 | `Delete` / `Backspace` | Dismiss the selected reminder |
 | `Ctrl+A` | Select every reminder, or clear the selection |
+| `Shift` + `F10` or the `Menu` key | Open the context menu for the focused reminder |
 | `Ctrl+click` | Add or remove an item from the selection |
 | Dragging a rectangle | Select every reminder it touches |
 | `Double-click` | Open the item in the main window |
@@ -75,6 +77,7 @@ The command palette can create an event or a task, open the reminder window, ope
 |---|---|
 | `←` `→` `↑` `↓` | Move the focus between the days |
 | `Enter` or `Space` | Create an item on the focused day |
+| `Shift` + `F10` or the `Menu` key | Open the context menu for the focused calendar item |
 | Double-click a day | Create an item on that day |
 | Double-click an item | Open it |
 
