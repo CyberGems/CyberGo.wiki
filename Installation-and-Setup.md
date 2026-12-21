@@ -32,13 +32,13 @@ The installer is not digitally signed yet, so Windows SmartScreen may show a war
 
 ## First run
 
-On the first launch, a three-step wizard walks through the setup:
+On the first launch, CyberGo opens a three-step wizard:
 
-1. **Welcome**, where you choose the interface language, the theme and the accent tint
-2. **Reminders**, where you set where reminder popups appear, the sound and the Windows startup option
-3. **Ready**, with a short reminder of quick capture, the lock screen and the tray
+1. **Welcome**: choose the interface language, visual theme and accent tint
+2. **Reminders & quick capture**: choose where reminder popups appear and whether they play a sound
+3. **Ready**: quick tips for global capture (`Alt+G`), the lock screen and the system tray
 
-After that, the main window opens with an empty agenda and a Quick Add field ready to use. A short animated tip then explains how to pin the tray icon.
+Use **Skip** or `Esc` to finish early. The main window then opens with an empty agenda and a Quick Add field ready to use, followed by a short animated tip that explains how to pin the tray icon. To reopen the guide, use **Settings → General → Welcome guide → Show welcome guide**.
 
 ---
 
