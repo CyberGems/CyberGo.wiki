@@ -59,5 +59,5 @@ El consejo aparece una vez. Su casilla **No mostrar más** empieza marcada, así
 
 ## Configuración relacionada
 
-- **Minimizar a la bandeja** mantiene CyberGo en segundo plano al cerrar la ventana. **Iniciar con Windows** lo lanza al iniciar sesión. No hay un ajuste de inicio minimizado.
+- **Minimizar a la bandeja** mantiene CyberGo en segundo plano al cerrar la ventana. **Iniciar con Windows** lo lanza al iniciar sesión, e **Iniciar minimizado** lo abre en la bandeja en vez de la ventana cuando lo inicia Windows.
 - **Atajo global** muestra u oculta CyberGo. Consulta [Atajos de teclado](Keyboard-Shortcuts-es) y [Configuración](Settings-es).

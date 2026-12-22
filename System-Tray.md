@@ -59,5 +59,5 @@ The tip appears once. Its **Don't show again** row starts checked, so dismissing
 
 ## Related Settings
 
-- **Minimize to tray** keeps CyberGo in the background when you close the window. **Start with Windows** launches it at sign-in. There is no start-minimized setting.
+- **Minimize to tray** keeps CyberGo in the background when you close the window. **Start with Windows** launches it at sign-in, and **Start minimized** opens it in the tray instead of the window when Windows starts it.
 - **Global hotkey** shows or hides CyberGo. See [Keyboard Shortcuts](Keyboard-Shortcuts) and [Settings](Settings).
