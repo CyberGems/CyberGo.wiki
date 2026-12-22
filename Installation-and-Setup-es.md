@@ -48,6 +48,10 @@ Usa **Omitir** o `Esc` para terminar antes. Después, la ventana principal se ab
 
 **Ajustes**, luego **General**, activa el lanzamiento de CyberGo al iniciar sesión en Windows.
 
+### Iniciar minimizado
+
+Con **Iniciar con Windows** activado, **Ajustes → General → Iniciar minimizado** abre CyberGo en la bandeja en vez de la ventana cuando Windows lo inicia al iniciar sesión. Viene activado por defecto. Las aperturas manuales siempre muestran la ventana, y el ajuste se oculta mientras Iniciar con Windows está desactivado.
+
 ### Pantalla de bloqueo
 
 **Ajustes**, luego **Seguridad**, te permite definir una contraseña o un PIN numérico. Anota el código de recuperación cuando se muestre, porque solo aparece una vez.

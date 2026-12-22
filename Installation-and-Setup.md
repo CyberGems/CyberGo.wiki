@@ -48,6 +48,10 @@ Use **Skip** or `Esc` to finish early. The main window then opens with an empty 
 
 **Settings**, then **General**, enables launching CyberGo when you sign in to Windows.
 
+### Start minimized
+
+With **Start with Windows** enabled, **Settings → General → Start minimized** opens CyberGo in the tray instead of the window when Windows starts it at sign-in. It is on by default. Manual launches always show the window, and the setting is hidden while Start with Windows is off.
+
 ### Lock screen
 
 **Settings**, then **Security**, lets you set a password or a numeric PIN. Write down the recovery code when it is shown, because it is displayed only once.
