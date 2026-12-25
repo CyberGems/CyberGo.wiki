@@ -51,7 +51,7 @@ Una fila por app hermana con su icono y su descripción, y **Más detalles onlin
 
 ## Anclar el icono de la bandeja
 
-Windows esconde los iconos nuevos en el área de desbordamiento hasta que los anclas. Después del asistente inicial, CyberGo muestra un consejo animado que describe el arrastre.
+Windows esconde los iconos nuevos en el área de desbordamiento hasta que los anclas. Después de la configuración rápida, CyberGo muestra un consejo animado que describe el arrastre.
 
 El consejo aparece una vez. Su casilla **No mostrar más** empieza marcada, así que cerrarlo de la forma normal lo mantiene oculto. Para verlo otra vez, abre **Ayuda** en el menú de la bandeja y elige **Mantener visible en bandeja...**.
 

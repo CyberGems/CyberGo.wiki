@@ -51,7 +51,7 @@ One row per sister app with its icon and description, plus **More details online
 
 ## Pinning the tray icon
 
-Windows hides new tray icons in the overflow area until you pin them. After the first-run wizard, CyberGo shows an animated tip that describes the drag.
+Windows hides new tray icons in the overflow area until you pin them. After the quick setup, CyberGo shows an animated tip that describes the drag.
 
 The tip appears once. Its **Don't show again** row starts checked, so dismissing it the ordinary way keeps it hidden. To see it again, open **Help** in the tray menu and choose **Keep visible in tray...**.
 

@@ -38,7 +38,7 @@ On the first launch, CyberGo opens a three-step wizard:
 2. **Reminders & quick capture**: choose where reminder popups appear and whether they play a sound
 3. **Ready**: quick tips for global capture (`Alt+G`), the lock screen and the system tray
 
-Use **Skip** or `Esc` to finish early. The main window then opens with an empty agenda and a Quick Add field ready to use, followed by a short animated tip that explains how to pin the tray icon. To reopen the guide, use **Settings → General → Welcome guide → Show welcome guide**.
+Use **Skip** or `Esc` to finish early. The main window then opens with an empty agenda and a Quick Add field ready to use, followed by a short animated tip that explains how to pin the tray icon. To reopen it, use **Settings → General → Quick setup → Show quick setup**.
 
 ---
 

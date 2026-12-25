@@ -38,7 +38,7 @@ En el primer inicio, CyberGo abre un asistente de tres pasos:
 2. **Avisos y captura rápida**: elige dónde aparecen los avisos de recordatorio y si suenan al mostrarse
 3. **Listo**: consejos rápidos sobre la captura global (`Alt+G`), la pantalla de bloqueo y la bandeja del sistema
 
-Usa **Omitir** o `Esc` para terminar antes. Después, la ventana principal se abre con una agenda vacía y un campo de Agregado rápido listo para usar, seguida de un consejo animado que explica cómo anclar el icono de la bandeja. Para volver a abrir la guía, usa **Configuración → General → Guía de bienvenida → Mostrar guía de bienvenida**.
+Usa **Omitir** o `Esc` para terminar antes. Después, la ventana principal se abre con una agenda vacía y un campo de Agregado rápido listo para usar, seguida de un consejo animado que explica cómo anclar el icono de la bandeja. Para volver a abrirla, usa **Configuración → General → Configuración rápida → Mostrar configuración rápida**.
 
 ---
 
